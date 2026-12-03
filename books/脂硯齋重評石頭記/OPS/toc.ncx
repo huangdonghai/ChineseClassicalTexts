@@ -1,0 +1,516 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ncx xmlns="http://www.daisy.org/z3986/2005/ncx/" version="2005-1">
+  <head>
+    <meta name="dtb:uid" content="https://zh.wikisource.org/wiki/%E8%84%82%E7%A1%AF%E9%BD%8B%E9%87%8D%E8%A9%95%E7%9F%B3%E9%A0%AD%E8%A8%98" />
+    <meta name="dtb:depth" content="1" />
+    <meta name="dtb:totalPageCount" content="0" />
+    <meta name="dtb:maxPageNumber" content="0" />
+  </head>
+  <docTitle><text>脂硯齋重評石頭記</text></docTitle>
+  <navMap>
+    <navPoint id="cover-page" playOrder="1">
+      <navLabel><text>封面</text></navLabel>
+      <content src="cover.xhtml" />
+    </navPoint>
+    <navPoint id="title" playOrder="2">
+      <navLabel><text>題名頁</text></navLabel>
+      <content src="title.xhtml" />
+    </navPoint>
+    <navPoint id="c0_zhi_yan_zhai_zhong_ping_shi_tou_ji" playOrder="3">
+      <navLabel><text>脂硯齋重評石頭記</text></navLabel>
+      <content src="c0.xhtml" />
+    </navPoint>
+    <navPoint id="c1_zhi_yan_zhai_zhong_ping_shi_tou_ji_qi_xu" playOrder="4">
+      <navLabel><text>戚蓼生序</text></navLabel>
+      <content src="c1.xhtml" />
+    </navPoint>
+    <navPoint id="c2_zhi_yan_zhai_zhong_ping_shi_tou_ji_fan_li" playOrder="5">
+      <navLabel><text>凡例</text></navLabel>
+      <content src="c2.xhtml" />
+    </navPoint>
+    <navPoint id="c3_zhi_yan_zhai_zhong_ping_shi_tou_ji_di_yi_hui" playOrder="6">
+      <navLabel><text>第一回　甄士隱夢幻識通靈　賈雨村風塵懷閨秀</text></navLabel>
+      <content src="c3.xhtml" />
+    </navPoint>
+    <navPoint id="c4_zhi_yan_zhai_zhong_ping_shi_tou_ji_di_er_hui" playOrder="7">
+      <navLabel><text>第二回　賈夫人仙逝揚州城　冷子興演說榮國府</text></navLabel>
+      <content src="c4.xhtml" />
+    </navPoint>
+    <navPoint id="c5_zhi_yan_zhai_zhong_ping_shi_tou_ji_di_san_hui" playOrder="8">
+      <navLabel><text>第三回　金陵城起復賈雨村　榮國府收養林黛玉</text></navLabel>
+      <content src="c5.xhtml" />
+    </navPoint>
+    <navPoint id="c6_zhi_yan_zhai_zhong_ping_shi_tou_ji_di_si_hui" playOrder="9">
+      <navLabel><text>第四回　薄命女偏逢薄命郎　葫蘆僧亂判葫蘆案</text></navLabel>
+      <content src="c6.xhtml" />
+    </navPoint>
+    <navPoint id="c7_zhi_yan_zhai_zhong_ping_shi_tou_ji_di_wu_hui" playOrder="10">
+      <navLabel><text>第五回　開生面夢演紅樓夢　立新場情傳幻境情</text></navLabel>
+      <content src="c7.xhtml" />
+    </navPoint>
+    <navPoint id="c8_zhi_yan_zhai_zhong_ping_shi_tou_ji_di_liu_hui" playOrder="11">
+      <navLabel><text>第六回　賈寶玉初試雲雨情　劉姥姥一進榮國府</text></navLabel>
+      <content src="c8.xhtml" />
+    </navPoint>
+    <navPoint id="c9_zhi_yan_zhai_zhong_ping_shi_tou_ji_di_qi_hui" playOrder="12">
+      <navLabel><text>第七回　送宮花周瑞嘆英蓮　談肄業秦鐘結寶玉</text></navLabel>
+      <content src="c9.xhtml" />
+    </navPoint>
+    <navPoint id="c10_zhi_yan_zhai_zhong_ping_shi_tou_ji_di_ba_hui" playOrder="13">
+      <navLabel><text>第八回　薛寶釵小恙梨香院　賈寶玉大醉絳芸軒</text></navLabel>
+      <content src="c10.xhtml" />
+    </navPoint>
+    <navPoint id="c11_zhi_yan_zhai_zhong_ping_shi_tou_ji_di_jiu_hui" playOrder="14">
+      <navLabel><text>第九回　戀風流情友入家塾　起嫌疑頑童鬧學堂</text></navLabel>
+      <content src="c11.xhtml" />
+    </navPoint>
+    <navPoint id="c12_zhi_yan_zhai_zhong_ping_shi_tou_ji_di_shi_hui" playOrder="15">
+      <navLabel><text>第十回　金寡婦貪利權受辱　張太醫論病細窮源</text></navLabel>
+      <content src="c12.xhtml" />
+    </navPoint>
+    <navPoint id="c13_zhi_yan_zhai_zhong_ping_shi_tou_ji_di_shi_yi_hui" playOrder="16">
+      <navLabel><text>第十一回　慶壽辰寧府排家宴　見熙鳳賈瑞起淫心</text></navLabel>
+      <content src="c13.xhtml" />
+    </navPoint>
+    <navPoint id="c14_zhi_yan_zhai_zhong_ping_shi_tou_ji_di_shi_er_hui" playOrder="17">
+      <navLabel><text>第十二回　王熙鳳毒設相思局　賈天祥正照風月鑑</text></navLabel>
+      <content src="c14.xhtml" />
+    </navPoint>
+    <navPoint id="c15_zhi_yan_zhai_zhong_ping_shi_tou_ji_di_shi_san_hui" playOrder="18">
+      <navLabel><text>第十三回　秦可卿死封龍禁尉　王熙鳳協理寧國府</text></navLabel>
+      <content src="c15.xhtml" />
+    </navPoint>
+    <navPoint id="c16_zhi_yan_zhai_zhong_ping_shi_tou_ji_di_shi_si_hui" playOrder="19">
+      <navLabel><text>第十四回　林如海捐館揚州城　賈寶玉路謁北靜王</text></navLabel>
+      <content src="c16.xhtml" />
+    </navPoint>
+    <navPoint id="c17_zhi_yan_zhai_zhong_ping_shi_tou_ji_di_shi_wu_hui" playOrder="20">
+      <navLabel><text>第十五回　王鳳姐弄權鐵檻寺　秦鯨卿得趣饅頭庵</text></navLabel>
+      <content src="c17.xhtml" />
+    </navPoint>
+    <navPoint id="c18_zhi_yan_zhai_zhong_ping_shi_tou_ji_di_shi_liu_hui" playOrder="21">
+      <navLabel><text>第十六回　賈元春才選鳳藻宮　秦鯨卿夭逝黃泉路</text></navLabel>
+      <content src="c18.xhtml" />
+    </navPoint>
+    <navPoint id="c19_zhi_yan_zhai_zhong_ping_shi_tou_ji_di_shi_qi_hui" playOrder="22">
+      <navLabel><text>第十七回　會芳園試才題對額　賈寶玉機敏動諸賓</text></navLabel>
+      <content src="c19.xhtml" />
+    </navPoint>
+    <navPoint id="c20_zhi_yan_zhai_zhong_ping_shi_tou_ji_di_shi_ba_hui" playOrder="23">
+      <navLabel><text>第十八回　林黛玉誤剪香囊袋　賈元春歸省慶元宵</text></navLabel>
+      <content src="c20.xhtml" />
+    </navPoint>
+    <navPoint id="c21_zhi_yan_zhai_zhong_ping_shi_tou_ji_di_shi_jiu_hui" playOrder="24">
+      <navLabel><text>第十九回　情切切良宵花解語　意綿綿靜日玉生香</text></navLabel>
+      <content src="c21.xhtml" />
+    </navPoint>
+    <navPoint id="c22_zhi_yan_zhai_zhong_ping_shi_tou_ji_di_er_shi_hui" playOrder="25">
+      <navLabel><text>第二十回　王熙鳳正言彈妒意　林黛玉俏語謔嬌音</text></navLabel>
+      <content src="c22.xhtml" />
+    </navPoint>
+    <navPoint id="c23_zhi_yan_zhai_zhong_ping_shi_tou_ji_di_er_shi_yi_hui" playOrder="26">
+      <navLabel><text>第二十一回　賢襲人嬌嗔箴寶玉　俏平兒軟語救賈璉</text></navLabel>
+      <content src="c23.xhtml" />
+    </navPoint>
+    <navPoint id="c24_zhi_yan_zhai_zhong_ping_shi_tou_ji_di_er_shi_er_hui" playOrder="27">
+      <navLabel><text>第二十二回　聽曲文寶玉悟禪機　制燈迷賈政悲讖語</text></navLabel>
+      <content src="c24.xhtml" />
+    </navPoint>
+    <navPoint id="c25_zhi_yan_zhai_zhong_ping_shi_tou_ji_di_er_shi_san_hui" playOrder="28">
+      <navLabel><text>第二十三回　西廂記妙詞通戲語　牡丹亭艷曲警芳心</text></navLabel>
+      <content src="c25.xhtml" />
+    </navPoint>
+    <navPoint id="c26_zhi_yan_zhai_zhong_ping_shi_tou_ji_di_er_shi_si_hui" playOrder="29">
+      <navLabel><text>第二十四回　醉金剛輕財尚義俠　痴女兒遺帕惹相思</text></navLabel>
+      <content src="c26.xhtml" />
+    </navPoint>
+    <navPoint id="c27_zhi_yan_zhai_zhong_ping_shi_tou_ji_di_er_shi_wu_hui" playOrder="30">
+      <navLabel><text>第二十五回　魘魔法叔嫂逢五鬼　紅樓夢通靈遇雙真</text></navLabel>
+      <content src="c27.xhtml" />
+    </navPoint>
+    <navPoint id="c28_zhi_yan_zhai_zhong_ping_shi_tou_ji_di_er_shi_liu_hui" playOrder="31">
+      <navLabel><text>第二十六回　蜂腰橋設言傳心事　瀟湘館春困發幽情</text></navLabel>
+      <content src="c28.xhtml" />
+    </navPoint>
+    <navPoint id="c29_zhi_yan_zhai_zhong_ping_shi_tou_ji_di_er_shi_qi_hui" playOrder="32">
+      <navLabel><text>第二十七回　滴翠亭楊妃戲彩蝶　埋香冢飛燕泣殘紅</text></navLabel>
+      <content src="c29.xhtml" />
+    </navPoint>
+    <navPoint id="c30_zhi_yan_zhai_zhong_ping_shi_tou_ji_di_er_shi_ba_hui" playOrder="33">
+      <navLabel><text>第二十八回　蔣玉菡情贈茜香羅　薛寶釵羞籠紅麝串</text></navLabel>
+      <content src="c30.xhtml" />
+    </navPoint>
+    <navPoint id="c31_zhi_yan_zhai_zhong_ping_shi_tou_ji_di_er_shi_jiu_hui" playOrder="34">
+      <navLabel><text>第二十九回　享福人福深還禱福　痴情女情重愈斟情</text></navLabel>
+      <content src="c31.xhtml" />
+    </navPoint>
+    <navPoint id="c32_zhi_yan_zhai_zhong_ping_shi_tou_ji_di_san_shi_hui" playOrder="35">
+      <navLabel><text>第三十回　寶釵借扇機帶雙敲　齡官劃薔痴及局外</text></navLabel>
+      <content src="c32.xhtml" />
+    </navPoint>
+    <navPoint id="c33_zhi_yan_zhai_zhong_ping_shi_tou_ji_di_san_shi_yi_hui" playOrder="36">
+      <navLabel><text>第三十一回　撕扇子作千金一笑　因麒麟伏白首雙星</text></navLabel>
+      <content src="c33.xhtml" />
+    </navPoint>
+    <navPoint id="c34_zhi_yan_zhai_zhong_ping_shi_tou_ji_di_san_shi_er_hui" playOrder="37">
+      <navLabel><text>第三十二回　訴肺腑心迷活寶玉　含恥辱情烈死金釧</text></navLabel>
+      <content src="c34.xhtml" />
+    </navPoint>
+    <navPoint id="c35_zhi_yan_zhai_zhong_ping_shi_tou_ji_di_san_shi_san_hui" playOrder="38">
+      <navLabel><text>第三十三回　手足耽耽小動唇舌　不肖種種大遭笞撻</text></navLabel>
+      <content src="c35.xhtml" />
+    </navPoint>
+    <navPoint id="c36_zhi_yan_zhai_zhong_ping_shi_tou_ji_di_san_shi_si_hui" playOrder="39">
+      <navLabel><text>第三十四回　情中情因情感妹妹　錯裡錯以錯勸哥哥</text></navLabel>
+      <content src="c36.xhtml" />
+    </navPoint>
+    <navPoint id="c37_zhi_yan_zhai_zhong_ping_shi_tou_ji_di_san_shi_wu_hui" playOrder="40">
+      <navLabel><text>第三十五回　白玉釧親嚐蓮葉羹　黃金鶯巧結梅花絡</text></navLabel>
+      <content src="c37.xhtml" />
+    </navPoint>
+    <navPoint id="c38_zhi_yan_zhai_zhong_ping_shi_tou_ji_di_san_shi_liu_hui" playOrder="41">
+      <navLabel><text>第三十六回　綉鴛鴦夢兆絳芸軒　識分定情悟梨香院</text></navLabel>
+      <content src="c38.xhtml" />
+    </navPoint>
+    <navPoint id="c39_zhi_yan_zhai_zhong_ping_shi_tou_ji_di_san_shi_qi_hui" playOrder="42">
+      <navLabel><text>第三十七回　秋爽齋偶結海棠社　蘅蕪苑夜擬菊花題</text></navLabel>
+      <content src="c39.xhtml" />
+    </navPoint>
+    <navPoint id="c40_zhi_yan_zhai_zhong_ping_shi_tou_ji_di_san_shi_ba_hui" playOrder="43">
+      <navLabel><text>第三十八回　林瀟湘魁奪菊花詩　薛蘅蕪諷和螃蟹詠</text></navLabel>
+      <content src="c40.xhtml" />
+    </navPoint>
+    <navPoint id="c41_zhi_yan_zhai_zhong_ping_shi_tou_ji_di_san_shi_jiu_hui" playOrder="44">
+      <navLabel><text>第三十九回　村老嫗荒談承色笑　癡情子實意覓蹤跡</text></navLabel>
+      <content src="c41.xhtml" />
+    </navPoint>
+    <navPoint id="c42_zhi_yan_zhai_zhong_ping_shi_tou_ji_di_si_shi_hui" playOrder="45">
+      <navLabel><text>第四十回　史太君兩宴大觀園　金鴛鴦三宣牙牌令</text></navLabel>
+      <content src="c42.xhtml" />
+    </navPoint>
+    <navPoint id="c43_zhi_yan_zhai_zhong_ping_shi_tou_ji_di_si_shi_yi_hui" playOrder="46">
+      <navLabel><text>第四十一回　賈寶玉品茶攏翠庵　劉姥姥醉臥怡紅院</text></navLabel>
+      <content src="c43.xhtml" />
+    </navPoint>
+    <navPoint id="c44_zhi_yan_zhai_zhong_ping_shi_tou_ji_di_si_shi_er_hui" playOrder="47">
+      <navLabel><text>第四十二回　蘅蕪君蘭言解疑語　瀟湘子雅謬補餘香</text></navLabel>
+      <content src="c44.xhtml" />
+    </navPoint>
+    <navPoint id="c45_zhi_yan_zhai_zhong_ping_shi_tou_ji_di_si_shi_san_hui" playOrder="48">
+      <navLabel><text>第四十三回　閑取樂偶攢金慶壽　不了情暫撮土為香</text></navLabel>
+      <content src="c45.xhtml" />
+    </navPoint>
+    <navPoint id="c46_zhi_yan_zhai_zhong_ping_shi_tou_ji_di_si_shi_si_hui" playOrder="49">
+      <navLabel><text>第四十四回　變生不測鳳姐潑醋　喜出望外平兒理妝</text></navLabel>
+      <content src="c46.xhtml" />
+    </navPoint>
+    <navPoint id="c47_zhi_yan_zhai_zhong_ping_shi_tou_ji_di_si_shi_wu_hui" playOrder="50">
+      <navLabel><text>第四十五回　金蘭契互剖金蘭語　風雨夕悶制風雨詞</text></navLabel>
+      <content src="c47.xhtml" />
+    </navPoint>
+    <navPoint id="c48_zhi_yan_zhai_zhong_ping_shi_tou_ji_di_si_shi_liu_hui" playOrder="51">
+      <navLabel><text>第四十六回　尷尬人難免尷尬事　鴛鴦女誓絕鴛鴦偶</text></navLabel>
+      <content src="c48.xhtml" />
+    </navPoint>
+    <navPoint id="c49_zhi_yan_zhai_zhong_ping_shi_tou_ji_di_si_shi_qi_hui" playOrder="52">
+      <navLabel><text>第四十七回　呆霸王調情遭苦打　冷郎君懼禍走他鄉</text></navLabel>
+      <content src="c49.xhtml" />
+    </navPoint>
+    <navPoint id="c50_zhi_yan_zhai_zhong_ping_shi_tou_ji_di_si_shi_ba_hui" playOrder="53">
+      <navLabel><text>第四十八回　濫情人情誤思游藝　慕雅女雅集苦吟詩</text></navLabel>
+      <content src="c50.xhtml" />
+    </navPoint>
+    <navPoint id="c51_zhi_yan_zhai_zhong_ping_shi_tou_ji_di_si_shi_jiu_hui" playOrder="54">
+      <navLabel><text>第四十九回　琉璃世界白雪紅梅　脂粉香娃割腥啖膻</text></navLabel>
+      <content src="c51.xhtml" />
+    </navPoint>
+    <navPoint id="c52_zhi_yan_zhai_zhong_ping_shi_tou_ji_di_wu_shi_hui" playOrder="55">
+      <navLabel><text>第五十回　蘆雪爭聯即景詩　暖香塢創制春燈謎</text></navLabel>
+      <content src="c52.xhtml" />
+    </navPoint>
+    <navPoint id="c53_zhi_yan_zhai_zhong_ping_shi_tou_ji_di_wu_shi_yi_hui" playOrder="56">
+      <navLabel><text>第五十一回　薛小妹新編懷古詩　胡庸醫亂用虎狼藥</text></navLabel>
+      <content src="c53.xhtml" />
+    </navPoint>
+    <navPoint id="c54_zhi_yan_zhai_zhong_ping_shi_tou_ji_di_wu_shi_er_hui" playOrder="57">
+      <navLabel><text>第五十二回　俏平兒情掩蝦須鐲　勇晴雯病補雀金裘</text></navLabel>
+      <content src="c54.xhtml" />
+    </navPoint>
+    <navPoint id="c55_zhi_yan_zhai_zhong_ping_shi_tou_ji_di_wu_shi_san_hui" playOrder="58">
+      <navLabel><text>第五十三回　寧國府除夕祭宗祠　榮國府元宵開夜宴</text></navLabel>
+      <content src="c55.xhtml" />
+    </navPoint>
+    <navPoint id="c56_zhi_yan_zhai_zhong_ping_shi_tou_ji_di_wu_shi_si_hui" playOrder="59">
+      <navLabel><text>第五十四回　史太君破陳腐舊套　王熙鳳效戲彩斑衣</text></navLabel>
+      <content src="c56.xhtml" />
+    </navPoint>
+    <navPoint id="c57_zhi_yan_zhai_zhong_ping_shi_tou_ji_di_wu_shi_wu_hui" playOrder="60">
+      <navLabel><text>第五十五回　辱親女愚妾爭閑氣　欺幼主刁奴蓄險心</text></navLabel>
+      <content src="c57.xhtml" />
+    </navPoint>
+    <navPoint id="c58_zhi_yan_zhai_zhong_ping_shi_tou_ji_di_wu_shi_liu_hui" playOrder="61">
+      <navLabel><text>第五十六回　敏探春興利除宿弊　識寶釵小惠全大體</text></navLabel>
+      <content src="c58.xhtml" />
+    </navPoint>
+    <navPoint id="c59_zhi_yan_zhai_zhong_ping_shi_tou_ji_di_wu_shi_qi_hui" playOrder="62">
+      <navLabel><text>第五十七回　慧紫鵑情辭試忙玉　慈姨媽愛語慰痴顰</text></navLabel>
+      <content src="c59.xhtml" />
+    </navPoint>
+    <navPoint id="c60_zhi_yan_zhai_zhong_ping_shi_tou_ji_di_wu_shi_ba_hui" playOrder="63">
+      <navLabel><text>第五十八回　杏子陰假鳳泣虛凰　茜紗窗真情揆痴理</text></navLabel>
+      <content src="c60.xhtml" />
+    </navPoint>
+    <navPoint id="c61_zhi_yan_zhai_zhong_ping_shi_tou_ji_di_wu_shi_jiu_hui" playOrder="64">
+      <navLabel><text>第五十九回　柳葉渚邊嗔鶯吒燕　絳雲軒里召將飛符</text></navLabel>
+      <content src="c61.xhtml" />
+    </navPoint>
+    <navPoint id="c62_zhi_yan_zhai_zhong_ping_shi_tou_ji_di_liu_shi_hui" playOrder="65">
+      <navLabel><text>第六十回　茉莉粉替去薔薇硝　玫瑰露引來茯苓霜</text></navLabel>
+      <content src="c62.xhtml" />
+    </navPoint>
+    <navPoint id="c63_zhi_yan_zhai_zhong_ping_shi_tou_ji_di_liu_shi_yi_hui" playOrder="66">
+      <navLabel><text>第六十一回　投鼠忌器寶玉情贜　判冤決獄平兒情權</text></navLabel>
+      <content src="c63.xhtml" />
+    </navPoint>
+    <navPoint id="c64_zhi_yan_zhai_zhong_ping_shi_tou_ji_di_liu_shi_er_hui" playOrder="67">
+      <navLabel><text>第六十二回　憨湘雲醉眠芍藥裀　呆香菱情解石榴裙</text></navLabel>
+      <content src="c64.xhtml" />
+    </navPoint>
+    <navPoint id="c65_zhi_yan_zhai_zhong_ping_shi_tou_ji_di_liu_shi_san_hui" playOrder="68">
+      <navLabel><text>第六十三回　壽怡紅群芳開夜宴　死金丹獨艷理親喪</text></navLabel>
+      <content src="c65.xhtml" />
+    </navPoint>
+    <navPoint id="c66_zhi_yan_zhai_zhong_ping_shi_tou_ji_di_liu_shi_si_hui" playOrder="69">
+      <navLabel><text>第六十四回　幽淑女悲題五美吟　浪蕩子情遺九龍珮</text></navLabel>
+      <content src="c66.xhtml" />
+    </navPoint>
+    <navPoint id="c67_zhi_yan_zhai_zhong_ping_shi_tou_ji_di_liu_shi_wu_hui" playOrder="70">
+      <navLabel><text>第六十五回　賈二舍偷娶尤二姨　尤三姐思嫁柳二郎</text></navLabel>
+      <content src="c67.xhtml" />
+    </navPoint>
+    <navPoint id="c68_zhi_yan_zhai_zhong_ping_shi_tou_ji_di_liu_shi_liu_hui" playOrder="71">
+      <navLabel><text>第六十六回　情小妹耻情歸地府　冷二郎一冷入空門</text></navLabel>
+      <content src="c68.xhtml" />
+    </navPoint>
+    <navPoint id="c69_zhi_yan_zhai_zhong_ping_shi_tou_ji_di_liu_shi_qi_hui" playOrder="72">
+      <navLabel><text>第六十七回　見土儀顰卿思故里　聞秘事鳳姐訊家童</text></navLabel>
+      <content src="c69.xhtml" />
+    </navPoint>
+    <navPoint id="c70_zhi_yan_zhai_zhong_ping_shi_tou_ji_di_liu_shi_ba_hui" playOrder="73">
+      <navLabel><text>第六十八回　苦尤娘賺入大觀園　酸鳳姐大鬧寧國府</text></navLabel>
+      <content src="c70.xhtml" />
+    </navPoint>
+    <navPoint id="c71_zhi_yan_zhai_zhong_ping_shi_tou_ji_di_liu_shi_jiu_hui" playOrder="74">
+      <navLabel><text>第六十九回　弄小巧用借劍殺人　覺大限吞生金自逝</text></navLabel>
+      <content src="c71.xhtml" />
+    </navPoint>
+    <navPoint id="c72_zhi_yan_zhai_zhong_ping_shi_tou_ji_di_qi_shi_hui" playOrder="75">
+      <navLabel><text>第七十回　林黛玉重建桃花社　史湘雲偶填柳絮詞</text></navLabel>
+      <content src="c72.xhtml" />
+    </navPoint>
+    <navPoint id="c73_zhi_yan_zhai_zhong_ping_shi_tou_ji_di_qi_shi_yi_hui" playOrder="76">
+      <navLabel><text>第七十一回　嫌隙人有心生嫌隙　鴛鴦女無意遇鴛鴦</text></navLabel>
+      <content src="c73.xhtml" />
+    </navPoint>
+    <navPoint id="c74_zhi_yan_zhai_zhong_ping_shi_tou_ji_di_qi_shi_er_hui" playOrder="77">
+      <navLabel><text>第七十二回　王熙鳳恃強羞說病　來旺婦倚勢霸成親</text></navLabel>
+      <content src="c74.xhtml" />
+    </navPoint>
+    <navPoint id="c75_zhi_yan_zhai_zhong_ping_shi_tou_ji_di_qi_shi_san_hui" playOrder="78">
+      <navLabel><text>第七十三回　痴丫頭誤拾繡春囊　懦小姐不問累金鳳</text></navLabel>
+      <content src="c75.xhtml" />
+    </navPoint>
+    <navPoint id="c76_zhi_yan_zhai_zhong_ping_shi_tou_ji_di_qi_shi_si_hui" playOrder="79">
+      <navLabel><text>第七十四回　惑姦讒抄檢大觀園　矢孤介杜絕寧國府</text></navLabel>
+      <content src="c76.xhtml" />
+    </navPoint>
+    <navPoint id="c77_zhi_yan_zhai_zhong_ping_shi_tou_ji_di_qi_shi_wu_hui" playOrder="80">
+      <navLabel><text>第七十五回　開夜宴異兆發悲音　賞中秋新詞得佳讖</text></navLabel>
+      <content src="c77.xhtml" />
+    </navPoint>
+    <navPoint id="c78_zhi_yan_zhai_zhong_ping_shi_tou_ji_di_qi_shi_liu_hui" playOrder="81">
+      <navLabel><text>第七十六回　凸碧堂品笛感凄清　凹晶館聯詩悲寂寞</text></navLabel>
+      <content src="c78.xhtml" />
+    </navPoint>
+    <navPoint id="c79_zhi_yan_zhai_zhong_ping_shi_tou_ji_di_qi_shi_qi_hui" playOrder="82">
+      <navLabel><text>第七十七回　俏丫鬟抱屈夭風流　美優伶斬情歸水月</text></navLabel>
+      <content src="c79.xhtml" />
+    </navPoint>
+    <navPoint id="c80_zhi_yan_zhai_zhong_ping_shi_tou_ji_di_qi_shi_ba_hui" playOrder="83">
+      <navLabel><text>第七十八回　老學士閑徵姽嫿詞　痴公子杜撰芙蓉誄</text></navLabel>
+      <content src="c80.xhtml" />
+    </navPoint>
+    <navPoint id="c81_zhi_yan_zhai_zhong_ping_shi_tou_ji_di_qi_shi_jiu_hui" playOrder="84">
+      <navLabel><text>第七十九回　薛文龍悔娶河東獅　賈迎春誤嫁中山狼</text></navLabel>
+      <content src="c81.xhtml" />
+    </navPoint>
+    <navPoint id="c82_zhi_yan_zhai_zhong_ping_shi_tou_ji_di_ba_shi_hui" playOrder="85">
+      <navLabel><text>第八十回　懦弱迎春腸回九曲　姣怯香菱病入膏肓</text></navLabel>
+      <content src="c82.xhtml" />
+    </navPoint>
+    <navPoint id="continuation-81" playOrder="86">
+      <navLabel><text>第八十一回　紫菱洲收衣添別恨　薛蘅蕪煎藥護殘香　（今續起）</text></navLabel>
+      <content src="continuation-81.xhtml" />
+    </navPoint>
+    <navPoint id="continuation-82" playOrder="87">
+      <navLabel><text>第八十二回　紫鵑探病還詠月稿　寶玉憐花覓返魂方</text></navLabel>
+      <content src="continuation-82.xhtml" />
+    </navPoint>
+    <navPoint id="continuation-83" playOrder="88">
+      <navLabel><text>第八十三回　錦筵上鴛鴦翻舊令　短燭前熙鳳算餘錢</text></navLabel>
+      <content src="continuation-83.xhtml" />
+    </navPoint>
+    <navPoint id="continuation-84" playOrder="89">
+      <navLabel><text>第八十四回　蕉下客細勘分例簿　王熙鳳暗憶夢中言</text></navLabel>
+      <content src="continuation-84.xhtml" />
+    </navPoint>
+    <navPoint id="continuation-85" playOrder="90">
+      <navLabel><text>第八十五回　隔簾議聘先依名分　背人裹銀暗念親娘</text></navLabel>
+      <content src="continuation-85.xhtml" />
+    </navPoint>
+    <navPoint id="continuation-86" playOrder="91">
+      <navLabel><text>第八十六回　一聲秋字穿簾不應　幾葉遺箋到手猶香</text></navLabel>
+      <content src="continuation-86.xhtml" />
+    </navPoint>
+    <navPoint id="continuation-87" playOrder="92">
+      <navLabel><text>第八十七回　枕霞舊友重拈鶴影　瀟湘妃子暗疊鮫綃</text></navLabel>
+      <content src="continuation-87.xhtml" />
+    </navPoint>
+    <navPoint id="continuation-88" playOrder="93">
+      <navLabel><text>第八十八回　衛若蘭射圃開雕弓　金麒麟腰間認舊痕</text></navLabel>
+      <content src="continuation-88.xhtml" />
+    </navPoint>
+    <navPoint id="continuation-89" playOrder="94">
+      <navLabel><text>第八十九回　孫家報喪猶爭嫁奩　舊館開窗空候歸人</text></navLabel>
+      <content src="continuation-89.xhtml" />
+    </navPoint>
+    <navPoint id="continuation-90" playOrder="95">
+      <navLabel><text>第九十回　一江風送清明遠棹　半幅箋留海棠舊盟</text></navLabel>
+      <content src="continuation-90.xhtml" />
+    </navPoint>
+    <navPoint id="continuation-91" playOrder="96">
+      <navLabel><text>第九十一回　蕉窗展信遠人報暖　竹徑題箋春水生寒</text></navLabel>
+      <content src="continuation-91.xhtml" />
+    </navPoint>
+    <navPoint id="continuation-92" playOrder="97">
+      <navLabel><text>第九十二回　雨穿蘆簟巧姐留客　泥到麻鞋老嫗論禾</text></navLabel>
+      <content src="continuation-92.xhtml" />
+    </navPoint>
+    <navPoint id="continuation-93" playOrder="98">
+      <navLabel><text>第九十三回　疏簾背日人還故物　短牘連環字惹前愆</text></navLabel>
+      <content src="continuation-93.xhtml" />
+    </navPoint>
+    <navPoint id="continuation-94" playOrder="99">
+      <navLabel><text>第九十四回　清泉過甕故人試茗　淡墨侵綃稚女窺禪</text></navLabel>
+      <content src="continuation-94.xhtml" />
+    </navPoint>
+    <navPoint id="continuation-95" playOrder="100">
+      <navLabel><text>第九十五回　金針未度宮人問舊　翠幕初垂稚女看蛛</text></navLabel>
+      <content src="continuation-95.xhtml" />
+    </navPoint>
+    <navPoint id="continuation-96" playOrder="101">
+      <navLabel><text>第九十六回　宮門傳哀朱扉掩晝　西堂失語白髮聞更</text></navLabel>
+      <content src="continuation-96.xhtml" />
+    </navPoint>
+    <navPoint id="continuation-97" playOrder="102">
+      <navLabel><text>第九十七回　蘅蕪小徑秋來認草　瀟湘疏燈雨後留人</text></navLabel>
+      <content src="continuation-97.xhtml" />
+    </navPoint>
+    <navPoint id="continuation-98" playOrder="103">
+      <navLabel><text>第九十八回　舊扇當堂問誰曾見　荒門踏雪空尋故人</text></navLabel>
+      <content src="continuation-98.xhtml" />
+    </navPoint>
+    <navPoint id="continuation-99" playOrder="104">
+      <navLabel><text>第九十九回　兩府冬深官符到戶　孤燈夜半侍婢分衣</text></navLabel>
+      <content src="continuation-99.xhtml" />
+    </navPoint>
+    <navPoint id="continuation-100" playOrder="105">
+      <navLabel><text>第一百回　封門雪後紅玉問路　隔院燈前熙鳳託人</text></navLabel>
+      <content src="continuation-100.xhtml" />
+    </navPoint>
+    <navPoint id="continuation-101" playOrder="106">
+      <navLabel><text>第一百零一回　朱門雪歇官箋重到　石案燈殘弱子留名</text></navLabel>
+      <content src="continuation-101.xhtml" />
+    </navPoint>
+    <navPoint id="continuation-102" playOrder="107">
+      <navLabel><text>第一百零二回　殘更舊帳慈顏抱夢　破曉疏燈侍女裁衣</text></navLabel>
+      <content src="continuation-102.xhtml" />
+    </navPoint>
+    <navPoint id="continuation-103" playOrder="108">
+      <navLabel><text>第一百零三回　風裏家書孤雁難寄　簾邊私語弱女先聞</text></navLabel>
+      <content src="continuation-103.xhtml" />
+    </navPoint>
+    <navPoint id="continuation-104" playOrder="109">
+      <navLabel><text>第一百零四回　獄廟風沉茜雪分甌　寒堂日短紅玉傳話</text></navLabel>
+      <content src="continuation-104.xhtml" />
+    </navPoint>
+    <navPoint id="continuation-105" playOrder="110">
+      <navLabel><text>第一百零五回　公門雪霽歸人不語　舊苑春寒病客聞鶯</text></navLabel>
+      <content src="continuation-105.xhtml" />
+    </navPoint>
+    <navPoint id="continuation-106" playOrder="111">
+      <navLabel><text>第一百零六回　春深曲檻蘅君問藥　日薄疏簾顰兒還淚</text></navLabel>
+      <content src="continuation-106.xhtml" />
+    </navPoint>
+    <navPoint id="continuation-107" playOrder="112">
+      <navLabel><text>第一百零七回　瀟湘夜雨初移素幔　鴛鴦孤燈自剪青絲</text></navLabel>
+      <content src="continuation-107.xhtml" />
+    </navPoint>
+    <navPoint id="continuation-108" playOrder="113">
+      <navLabel><text>第一百零八回　獄廟重逢姥姥分餅　燈前問路熙鳳託兒</text></navLabel>
+      <content src="continuation-108.xhtml" />
+    </navPoint>
+    <navPoint id="continuation-109" playOrder="114">
+      <navLabel><text>第一百零九回　橋頭巧姐驚聞索價　村外劉姥笑喚歸人</text></navLabel>
+      <content src="continuation-109.xhtml" />
+    </navPoint>
+    <navPoint id="continuation-110" playOrder="115">
+      <navLabel><text>第一百一十回　旅櫬歸鄉雁傳舊語　昏燈照水雲認金麟</text></navLabel>
+      <content src="continuation-110.xhtml" />
+    </navPoint>
+    <navPoint id="continuation-111" playOrder="116">
+      <navLabel><text>第一百一十一回　瓜洲夜渡孤庵失客　雪盞泥痕舊友尋人</text></navLabel>
+      <content src="continuation-111.xhtml" />
+    </navPoint>
+    <navPoint id="continuation-112" playOrder="117">
+      <navLabel><text>第一百一十二回　畫裏故園重開小徑　燈前孤女初著緇衣</text></navLabel>
+      <content src="continuation-112.xhtml" />
+    </navPoint>
+    <navPoint id="continuation-113" playOrder="118">
+      <navLabel><text>第一百一十三回　舊院梅邊商定聘禮　寒窗燭底初行合巹</text></navLabel>
+      <content src="continuation-113.xhtml" />
+    </navPoint>
+    <navPoint id="continuation-114" playOrder="119">
+      <navLabel><text>第一百一十四回　茜巾還識花人出閣　短夜初寒麝月看門</text></navLabel>
+      <content src="continuation-114.xhtml" />
+    </navPoint>
+    <navPoint id="continuation-115" playOrder="120">
+      <navLabel><text>第一百一十五回　短檠細字孤兒續卷　冷灶餘糧寡母延賓</text></navLabel>
+      <content src="continuation-115.xhtml" />
+    </navPoint>
+    <navPoint id="continuation-116" playOrder="121">
+      <navLabel><text>第一百一十六回　遠浦寄聲蕉客有書　冷窗對字環兒代答</text></navLabel>
+      <content src="continuation-116.xhtml" />
+    </navPoint>
+    <navPoint id="continuation-117" playOrder="122">
+      <navLabel><text>第一百一十七回　殘園竹折還尋舊徑　破氈夜冷共嚥酸虀</text></navLabel>
+      <content src="continuation-117.xhtml" />
+    </navPoint>
+    <navPoint id="continuation-118" playOrder="123">
+      <navLabel><text>第一百一十八回　破牖宵深留釵照影　空橋雪曉還玉辭塵</text></navLabel>
+      <content src="continuation-118.xhtml" />
+    </navPoint>
+    <navPoint id="continuation-119" playOrder="124">
+      <navLabel><text>第一百一十九回　金陵薄暮熙鳳寄書　荒店微寒巧姐紡績</text></navLabel>
+      <content src="continuation-119.xhtml" />
+    </navPoint>
+    <navPoint id="continuation-120" playOrder="125">
+      <navLabel><text>第一百二十回　寒驛移燈重翻舊案　荒崖拂雪復見前塵</text></navLabel>
+      <content src="continuation-120.xhtml" />
+    </navPoint>
+    <navPoint id="about" playOrder="126">
+      <navLabel><text>关于</text></navLabel>
+      <content src="about.xhtml" />
+    </navPoint>
+  </navMap>
+</ncx>

@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+		      <package xmlns="http://www.idpf.org/2007/opf" unique-identifier="uid" version="3.0" xml:lang="zh" prefix="cc: http://creativecommons.org/ns#">
+			     <metadata xmlns:dc="http://purl.org/dc/elements/1.1/">
+				    <dc:identifier id="uid">https://zh.wikisource.org/wiki/%E6%98%A5%E7%A7%8B%E5%B7%A6%E5%82%B3%E6%AD%A3%E7%BE%A9</dc:identifier>
+				    <meta property="dcterms:modified">2026-12-03T15:32:11Z</meta>
+				    <dc:language>zh</dc:language>
+				    <dc:title id="meta-title">春秋左傳正義</dc:title>
+				    <meta refines="#meta-title" property="title-type">main</meta>
+				    <dc:source>https://zh.wikisource.org/wiki/%E6%98%A5%E7%A7%8B%E5%B7%A6%E5%82%B3%E6%AD%A3%E7%BE%A9</dc:source>
+				    <dc:rights xml:lang="en">Creative Commons BY-SA 3.0</dc:rights>
+				    <link rel="cc:license" href="http://creativecommons.org/licenses/by-sa/3.0/" />
+				    <dc:rights xml:lang="en">GNU Free Documentation License</dc:rights>
+				    <link rel="cc:license" href="http://www.gnu.org/copyleft/fdl.html" />
+				    <dc:contributor id="meta-bkp">Wikisource</dc:contributor>
+				    <meta refines="#meta-bkp" property="role" scheme="marc:relators">bkp</meta><meta name="cover" content="title" /></metadata>
+			     <manifest>
+				    <item href="nav.xhtml" id="nav" media-type="application/xhtml+xml" properties="nav" />
+				    <item href="toc.ncx" id="ncx" media-type="application/x-dtbncx+xml"/><item id="title" href="title.xhtml" media-type="application/xhtml+xml" />
+				    <item id="mainCss" href="main.css" media-type="text/css" /><item id="Wikisource-logo.svg.png" href="images/Wikisource-logo.svg.png" media-type="image/png" /><item id="c00" href="c00.xhtml" media-type="application/xhtml+xml" />
+<item id="c01" href="c01.xhtml" media-type="application/xhtml+xml" />
+<item id="c02" href="c02.xhtml" media-type="application/xhtml+xml" />
+<item id="c03" href="c03.xhtml" media-type="application/xhtml+xml" />
+<item id="c04" href="c04.xhtml" media-type="application/xhtml+xml" />
+<item id="c05" href="c05.xhtml" media-type="application/xhtml+xml" />
+<item id="c06" href="c06.xhtml" media-type="application/xhtml+xml" />
+<item id="c07" href="c07.xhtml" media-type="application/xhtml+xml" />
+<item id="c08" href="c08.xhtml" media-type="application/xhtml+xml" />
+<item id="c09" href="c09.xhtml" media-type="application/xhtml+xml" />
+<item id="c10" href="c10.xhtml" media-type="application/xhtml+xml" />
+<item id="c11" href="c11.xhtml" media-type="application/xhtml+xml" />
+<item id="c12" href="c12.xhtml" media-type="application/xhtml+xml" />
+<item id="c13" href="c13.xhtml" media-type="application/xhtml+xml" />
+<item id="c14" href="c14.xhtml" media-type="application/xhtml+xml" />
+<item id="c15" href="c15.xhtml" media-type="application/xhtml+xml" />
+<item id="c16" href="c16.xhtml" media-type="application/xhtml+xml" />
+<item id="c17" href="c17.xhtml" media-type="application/xhtml+xml" />
+<item id="c18" href="c18.xhtml" media-type="application/xhtml+xml" />
+<item id="c19" href="c19.xhtml" media-type="application/xhtml+xml" />
+<item id="c20" href="c20.xhtml" media-type="application/xhtml+xml" />
+<item id="c21" href="c21.xhtml" media-type="application/xhtml+xml" />
+<item id="c22" href="c22.xhtml" media-type="application/xhtml+xml" />
+<item id="c23" href="c23.xhtml" media-type="application/xhtml+xml" />
+<item id="c24" href="c24.xhtml" media-type="application/xhtml+xml" />
+<item id="c25" href="c25.xhtml" media-type="application/xhtml+xml" />
+<item id="c26" href="c26.xhtml" media-type="application/xhtml+xml" />
+<item id="c27" href="c27.xhtml" media-type="application/xhtml+xml" />
+<item id="c28" href="c28.xhtml" media-type="application/xhtml+xml" />
+<item id="c29" href="c29.xhtml" media-type="application/xhtml+xml" />
+<item id="c30" href="c30.xhtml" media-type="application/xhtml+xml" />
+<item id="c31" href="c31.xhtml" media-type="application/xhtml+xml" />
+<item id="c32" href="c32.xhtml" media-type="application/xhtml+xml" />
+<item id="c33" href="c33.xhtml" media-type="application/xhtml+xml" />
+<item id="c34" href="c34.xhtml" media-type="application/xhtml+xml" />
+<item id="c35" href="c35.xhtml" media-type="application/xhtml+xml" />
+<item id="c36" href="c36.xhtml" media-type="application/xhtml+xml" />
+<item id="c37" href="c37.xhtml" media-type="application/xhtml+xml" />
+<item id="c38" href="c38.xhtml" media-type="application/xhtml+xml" />
+<item id="c39" href="c39.xhtml" media-type="application/xhtml+xml" />
+<item id="c40" href="c40.xhtml" media-type="application/xhtml+xml" />
+<item id="c41" href="c41.xhtml" media-type="application/xhtml+xml" />
+<item id="c42" href="c42.xhtml" media-type="application/xhtml+xml" />
+<item id="c43" href="c43.xhtml" media-type="application/xhtml+xml" />
+<item id="c44" href="c44.xhtml" media-type="application/xhtml+xml" />
+<item id="c45" href="c45.xhtml" media-type="application/xhtml+xml" />
+<item id="c46" href="c46.xhtml" media-type="application/xhtml+xml" />
+<item id="c47" href="c47.xhtml" media-type="application/xhtml+xml" />
+<item id="c48" href="c48.xhtml" media-type="application/xhtml+xml" />
+<item id="c49" href="c49.xhtml" media-type="application/xhtml+xml" />
+<item id="c50" href="c50.xhtml" media-type="application/xhtml+xml" />
+<item id="c51" href="c51.xhtml" media-type="application/xhtml+xml" />
+<item id="c52" href="c52.xhtml" media-type="application/xhtml+xml" />
+<item id="c53" href="c53.xhtml" media-type="application/xhtml+xml" />
+<item id="c54" href="c54.xhtml" media-type="application/xhtml+xml" />
+<item id="c55" href="c55.xhtml" media-type="application/xhtml+xml" />
+<item id="c56" href="c56.xhtml" media-type="application/xhtml+xml" />
+<item id="c57" href="c57.xhtml" media-type="application/xhtml+xml" />
+<item id="c58" href="c58.xhtml" media-type="application/xhtml+xml" />
+<item id="c59" href="c59.xhtml" media-type="application/xhtml+xml" />
+<item id="c60" href="c60.xhtml" media-type="application/xhtml+xml" />
+<item id="c61" href="c61.xhtml" media-type="application/xhtml+xml" />
+<item id="c62_g_20px_Wikimedia_logo.svg.png_utm_source_zh.wikisource.org_utm_campaign_parser_utm_content_thumbnail" href="images/c62_g_20px_Wikimedia_logo.svg.png_utm_source_zh.wikisource.org_utm_campaign_parser_utm_content_thumbnail" media-type="image/png" />
+<item id="c63_0px_Wikipedia_logo_v2.svg.png_utm_source_zh.wikisource.org_utm_campaign_parser_utm_content_thumbnail" href="images/c63_0px_Wikipedia_logo_v2.svg.png_utm_source_zh.wikisource.org_utm_campaign_parser_utm_content_thumbnail" media-type="image/png" />
+<item id="c64_icon.svg_60px_PD_icon.svg.png_utm_source_zh.wikisource.org_utm_campaign_parser_utm_content_thumbnail" href="images/c64_icon.svg_60px_PD_icon.svg.png_utm_source_zh.wikisource.org_utm_campaign_parser_utm_content_thumbnail" media-type="image/png" />
+<item id="about" href="about.xhtml" media-type="application/xhtml+xml" />
+			     </manifest>
+			     <spine toc="ncx"><itemref idref="title" linear="yes" /><itemref idref="c00" linear="yes" /><itemref idref="c01" linear="yes" /><itemref idref="c02" linear="yes" /><itemref idref="c03" linear="yes" /><itemref idref="c04" linear="yes" /><itemref idref="c05" linear="yes" /><itemref idref="c06" linear="yes" /><itemref idref="c07" linear="yes" /><itemref idref="c08" linear="yes" /><itemref idref="c09" linear="yes" /><itemref idref="c10" linear="yes" /><itemref idref="c11" linear="yes" /><itemref idref="c12" linear="yes" /><itemref idref="c13" linear="yes" /><itemref idref="c14" linear="yes" /><itemref idref="c15" linear="yes" /><itemref idref="c16" linear="yes" /><itemref idref="c17" linear="yes" /><itemref idref="c18" linear="yes" /><itemref idref="c19" linear="yes" /><itemref idref="c20" linear="yes" /><itemref idref="c21" linear="yes" /><itemref idref="c22" linear="yes" /><itemref idref="c23" linear="yes" /><itemref idref="c24" linear="yes" /><itemref idref="c25" linear="yes" /><itemref idref="c26" linear="yes" /><itemref idref="c27" linear="yes" /><itemref idref="c28" linear="yes" /><itemref idref="c29" linear="yes" /><itemref idref="c30" linear="yes" /><itemref idref="c31" linear="yes" /><itemref idref="c32" linear="yes" /><itemref idref="c33" linear="yes" /><itemref idref="c34" linear="yes" /><itemref idref="c35" linear="yes" /><itemref idref="c36" linear="yes" /><itemref idref="c37" linear="yes" /><itemref idref="c38" linear="yes" /><itemref idref="c39" linear="yes" /><itemref idref="c40" linear="yes" /><itemref idref="c41" linear="yes" /><itemref idref="c42" linear="yes" /><itemref idref="c43" linear="yes" /><itemref idref="c44" linear="yes" /><itemref idref="c45" linear="yes" /><itemref idref="c46" linear="yes" /><itemref idref="c47" linear="yes" /><itemref idref="c48" linear="yes" /><itemref idref="c49" linear="yes" /><itemref idref="c50" linear="yes" /><itemref idref="c51" linear="yes" /><itemref idref="c52" linear="yes" /><itemref idref="c53" linear="yes" /><itemref idref="c54" linear="yes" /><itemref idref="c55" linear="yes" /><itemref idref="c56" linear="yes" /><itemref idref="c57" linear="yes" /><itemref idref="c58" linear="yes" /><itemref idref="c59" linear="yes" /><itemref idref="c60" linear="yes" /><itemref idref="c61" linear="yes" /><itemref idref="about" linear="yes" />
+			     </spine>
+		      </package>

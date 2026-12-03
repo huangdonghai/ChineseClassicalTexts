@@ -1,0 +1,410 @@
+/* 脂硯齋重評石頭記 — EPUB 样式 */
+:root {
+    /* 纸张与正文 */
+    --paper-color: #F4EFE3;
+    --text-color: #29251F;
+
+    /* 注释与批语 */
+    --interlinear-note-color: #75634B; /* 行间注*/
+    --inline-note-color: #526C62;      /* 行内双行夹注  */
+    --margin-note-color: #9A4037;    /* 眉批 */
+    --collation-note-color: #746B82;   /* 校勘记 */
+
+    /* 古籍标记 */
+    --proper-name-color: #65594B;      /* 专名号 */
+    --book-title-color: #65594B;       /* 书名号 */
+    --emphasis-mark-color: #B34A3C;    /* 朱笔圈点 */
+    --uncertain-text-color: #A18C70;   /* 缺字、存疑 */
+
+    /* 版式元素 */
+    --header-color: #948675;           /* 页眉 */
+    --footer-color: #948675;           /* 页脚 */
+    --rule-color: #D5CABB;             /* 界栏 */
+
+    /* 阅读标注 */
+    --highlight-color: #E9D8A2;
+}
+
+/* 基础 */
+
+@property --parent-color {
+    syntax: "<color>";
+    inherits: true;
+    initial-value: black;
+}
+
+@counter-style footnote {
+    system: extends cjk-decimal;
+    prefix: "〔";
+    suffix: "〕";
+}
+
+ol {
+    list-style-type: footnote;
+}
+
+ol > li::marker {
+    color: #9A4037;
+    font-size: 0.75em;
+}
+
+/*
+.parent {
+    --parent-color: currentColor;
+}
+
+.child {
+    color: white;
+    background-color: var(--parent-color);
+}
+*/
+body {
+  line-height: 1.5;
+  margin-inline-start: 8em;
+  margin-inline-end: 0.5em;
+  font-family: st;
+  text-align: justify;
+  text-spacing-trim: /*normal; */trim-all;
+  hanging-punctuation: force-end;/**/
+  writing-mode: vertical-rl;
+}
+
+title {
+	font-family: bt;
+}
+
+p {
+	line-height: 1.5em;
+  /*text-align: justify;*/
+}
+.center {
+  width: 100%;
+  text-align: center;
+}
+
+.center * {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* 章节标题 */
+h1.chapter-title {
+  text-align: left;
+  font-size: 1.0em;
+  line-height: 1.7;
+  margin-inline-start: -4em;
+  margin-block-start: 1.2em;
+  margin-block-end: 1.6em;
+  font-family: bt;
+}
+
+h1.book-title {
+  text-align: center;
+  font-size: 1.8em;
+  margin: 1.5em 0 0.5em;
+}
+
+p.book-author {
+  text-align: center;
+  margin: 0 0 1.6em;
+}
+
+p.book-info {
+  font-size: 0.92em;
+  margin: 0.8em 0 1.2em;
+}
+
+/* 批语与注释 */
+.commentary {
+  font-size: 95%;
+  color: #a22f01;
+}
+
+.chapter-head-note,
+.chapter-tail-note {
+	font-size: 75%;
+	color: DarkGreen;
+    --parent-color: DarkGreen;
+	font-family: kt;
+	line-height: 1.2em;
+}
+
+.inline-note {
+	font-size: 75%;
+	color: var(--inline-note-color);
+	-hutu-note-placement: inline;
+    --parent-color: var(--inline-note-color);
+	font-family: kt;
+	line-height: 1.2em
+}
+
+.interline-note {
+	font-size: 75%;
+	color: var(--interlinear-note-color);
+	-hutu-note-placement: interline;
+	-hutu-note-anchor: end;
+    --parent-color: var(--interlinear-note-color);
+	font-family: kt;
+	line-height: 1.5em
+}
+.margin-note {
+	font-size: 75%;
+	color: var(--margin-note-color);
+	-hutu-note-placement: margin;
+    --parent-color: var(--margin-note-color);
+	font-family: kt;
+	line-height: 1.2em;
+  margin-inline-start: 0.5em;
+  margin-inline-end: 1.0em;
+  text-indent: 0;
+}
+
+.banben {
+  border-radius: 2px;
+  border-width: 0.5px;
+  border-style: solid;
+  border-color: currentColor;
+  /*background-color: var(--parent-color);
+  color: white;*/
+  
+  text-indent: 0;
+  line-height: 100%;
+  
+  display: inline-block;
+  
+  margin-inline-start: 0.05em;
+  margin-inline-end: 0.05em;
+  padding-inline-start: 0.05em;
+  padding-inline-end: 0.05em;
+}
+
+.jxbanben {
+  border-radius: 2px;
+  border-width: 0.5px;
+  border-style: solid;
+  border-color: currentColor;
+  /*background-color: var(--parent-color);
+  color: white;*/
+  
+  text-indent: 0;
+  line-height: 100%;
+  
+  display: inline-block;
+  
+  margin-inline-start: 0.05em;
+  margin-inline-end: 0.05em;
+  padding-inline-start: 0.05em;
+  padding-inline-end: 0.05em;
+}
+
+.footnote-id {
+	font-size: 0.75em;
+	text-decoration: none;
+  text-spacing-trim: trim-all;
+}
+
+.footnote-id-back {
+	display: none;
+}
+sup {
+	vertical-align: baseline;
+}
+
+.zhu-shi {
+	font-family: bt;
+	font-size: 1em;
+}
+
+.hidden-mark {
+  color: transparent;
+  font-size: 0;
+}
+
+.editor-note {
+  color: var(--color-destructive--visited, #996666);
+}
+
+.text-center {
+  text-align: center;
+}
+
+/* 缩进占位 */
+.indent-2em {
+  display: inline-block;
+  inline-size: 2em;
+}
+
+.indent-4em {
+  display: inline-block;
+  inline-size: 4em;
+}
+
+/* 图片尺寸 */
+.img-250x354 {
+  width: 250px;
+  height: 354px;
+}
+.img-125x37 {
+  width: 125px;
+  height: 37px;
+}
+.img-48x48 {
+  width: 48px;
+  height: 48px;
+}
+.img-46x19 {
+  width: 46px;
+  height: 19px;
+}
+.img-40x17 {
+  width: 40px;
+  height: 17px;
+}
+.img-30x46 {
+  width: 30px;
+  height: 46px;
+}
+.img-30x45 {
+  width: 30px;
+  height: 45px;
+}
+.img-30x43 {
+  width: 30px;
+  height: 43px;
+}
+.img-30x42 {
+  width: 30px;
+  height: 42px;
+}
+.img-30x21 {
+  width: 30px;
+  height: 21px;
+}
+
+/* 封面 */
+body.cover-page {
+  background-color: ghostwhite;
+  text-align: center;
+  margin-right: auto;
+  margin-left: auto;
+  text-indent: 0;
+}
+
+/* 授权信息 */
+.licenseContainer {
+  display: flex;
+  align-items: center;
+  box-sizing: border-box;
+  margin-top: 1em;
+  margin-bottom: 0.25em;
+  padding: 10px;
+  border: 2px solid var(--border-subtle, #8888aa);
+  background-color: var(--background-color-neutral-subtle, #f7f8ff);
+  color: var(--color-base, #202122);
+  page-break-before: always;
+  break-before: page;
+}
+
+.licenseContainer img {
+  flex: none;
+  margin-right: 10px;
+}
+
+.licenseContainer p {
+  margin: 0;
+}
+
+/* 异文提示 */
+.variant-text {
+  color: light-dark(black, white);
+  border-bottom: 1px dotted red;
+  background: light-dark(linen, #311);
+  cursor: pointer;
+  position: relative;
+}
+
+.variant-tooltip {
+  display: none;
+  position: absolute;
+  bottom: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #333;
+  color: #fff;
+  padding: 3px 8px;
+  border-radius: 4px;
+  white-space: nowrap;
+  font-size: 0.9em;
+  z-index: 100;
+}
+
+.variant-text:hover .variant-tooltip,
+.variant-text:focus .variant-tooltip,
+.variant-text:active .variant-tooltip {
+  display: block;
+}
+
+/***********************/
+/*字体*/
+@font-face {
+  font-family: "st";
+  src: local("TsukuMinPr6-M");
+}
+@font-face {
+  font-family: "fs";
+  src: local("仿宋"), local("SotyrFangsong-Regular");
+}
+@font-face {
+  font-family: "kt";
+  src: local("LXGW WenKai Light");
+}
+@font-face {
+  font-family: "ht";
+  src: local("TsukuMinPr6-HV");
+}
+@font-face {
+  font-family: "bt";
+  src: local("TsukuMinPr6-HV");
+}
+/***********************/
+
+.continuation-boundary {
+  margin-block-start: 2em;
+  text-align: center;
+  font-family: kt;
+  font-size: 0.9em;
+}
+
+.continuation-note {
+  margin-block-start: 2em;
+  border-block-start: 1px solid currentColor;
+  padding-block-start: 0.75em;
+  font-family: kt;
+  font-size: 0.9em;
+}
+
+.continuation-note h2 {
+  margin-block: 0 0.5em;
+  font-size: 1.05em;
+}
+
+.continuation-sources {
+  font-size: 0.9em;
+}
+
+/* 段落缩进 */
+p.text-indent-1em { text-indent: 1em; }
+p.text-indent-2em { text-indent: 2em; }
+p.text-indent-3em { text-indent: 3em; }
+p.text-indent-4em, div.text-indent-4em { text-indent: 4em; }
+p.text-indent-5em { text-indent: 5em; }
+p.chapter-head-note-indent { text-indent: 1.5em; }
+
+p.paragraph-continues { margin-block-end: 0; }
+p.paragraph-continued { margin-block-start: 0; }
+
+/* 通靈寶玉圖式的兩列 */
+span.inline-gap-5em { margin-inline-start: 5em; }
+span.inline-gap-6em { margin-inline-start: 6em; }
+
+p.text-start, div.text-start { text-align: start; }
