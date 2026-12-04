@@ -275,3 +275,11 @@ body {
 	margin-inline: auto !important;
 	text-indent: 0 !important;
 }
+
+/* 题名页署名 */
+.epub-title-credit {
+	font-family: kt;
+	font-size: 0.75em;
+	text-indent: 0;
+	margin-block: 0.25em 0;
+}
