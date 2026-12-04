@@ -1,108 +1,348 @@
+/***********************/
+/*字体*/
+@font-face {
+  font-family: "st";
+  src: local("TsukuMinPr6-M");
+}
+@font-face {
+  font-family: "fs";
+  src: local("仿宋"), local("SotyrFangsong-Regular");
+}
+@font-face {
+  font-family: "kt";
+  src: local("LXGW WenKai Light");
+}
+@font-face {
+  font-family: "ht";
+  src: local("TsukuMinPr6-HV");
+}
+@font-face {
+  font-family: "bt";
+  src: local("TsukuMinPr6-HV");
+}
+
+.epub-volume-heading, h2, h3 {
+	font-family: bt;
+}
+
 body {
 	line-height: 1.2;
+	font-family: st;
+	writing-mode: vertical-rl;/**/
+	text-align: justify;
+	line-height: 1.33em;
+	margin-block: 0;
+	font-synthesis-weight: none;
 }
 
-/* images */
-div.floatright {
-	float: right;
-	clear: right;
-	position: relative;
-	margin: 0.5em 0 0.8em 1.4em;
+
+.epub-volume-heading {
+	font-size: 1.0em;
+	margin-block: 0 0.25em;
 }
 
-div.floatleft {
-	float: left;
-	clear: left;
-	position: relative;
-	margin: 0.5em 1.4em 0.8em 0;
+.epub-volume-range {
+	font-family: kt;
+	font-size: 0.7em;
+	-hutu-note-placement: inline;
+	line-height: 1.0em;
 }
 
-.center {
+.epub-volume-credits {
+	margin-block: 0 1em;
+	text-align: right;
+	font-family: kt;
+	font-size: 0.75em;
+}
+
+.epub-era-heading {
+	font-size: 1.0em;
+	margin-block: 1em 0.5em;
+}
+
+.epub-year-heading {
+	font-size: 1.0em;
+	margin-block: 0.9em 0.4em;
+}
+
+/* 經、傳、注、音義、疏 */
+
+.epub-jing {
+	font-size: 1.0em;
+	text-indent: 2em;
+}
+
+.epub-zhu {
+	color: #A22F01 !important;
+	font-family: kt;
+	font-size: 0.75em !important;
+	font-weight: normal !important;
+	-hutu-note-placement: inline;
+	line-height: 1.2em;
+}
+
+.epub-yinyi {
+	color: navy !important;
+	font-family: kt;
+	font-size: 0.75rem !important;
+	font-weight: normal !important;
+	-hutu-note-placement: inline;
+	line-height: 1.2em;
+}
+
+.epub-shu {
+	color: #996666 !important;
+	font-family: kt;
+	font-size: 0.75em !important;
+	font-weight: normal !important;
+	-hutu-note-placement: inline;
+	line-height: 1.2em;
+}
+
+.epub-chuan {
+	font-size: 1em;
+	font-weight: normal;
+	text-indent: 2em;
+}
+
+/* 注、音義、疏徽章 */
+
+.epub-annotation-badge {
+	display: inline-block;
+	text-indent: 0;
+	border: 0.05em solid currentColor;
+	border-radius: 2px;
+	color: #fff;
+	font-size: 0.9em;
+	line-height: 1;
+	white-space: nowrap;
+	
+  margin-inline-start: 0.05em;
+  margin-inline-end: 0.05em;
+  padding-inline-start: 0.05em;
+  padding-inline-end: 0.05em;
+  
+  font-family: bt;
+}
+
+.epub-badge-zhu {
+	color: #8A2800;
+}
+
+.epub-badge-yinyi {
+	color: navy;
+}
+
+.epub-badge-shu {
+	background-color: #744848;
+	border-color: #744848;
+	font-size: 1.2em;
+}
+
+.epub-small-blue.epub-note-in-shu {
+	font-size: 0.694444rem !important;
+	font-weight: normal;
+}
+
+.epub-small-blue.epub-note-in-large-shu {
+	font-size: 0.798611rem !important;
+	font-weight: normal;
+}
+
+/* 多栏目录样式 */
+
+@media all and (max-width:720px) {
+	.mw-parser-output .multicol>tr>td,
+	.mw-parser-output .multicol>tbody>tr>td {
+		display: block!important;
+		width: 100%!important;
+		padding: 0!important;
+	}
+}
+
+.mw-parser-output .multicol {
+	border: 0;
+	border-collapse: collapse;
+	background-color: transparent;
+	color: inherit;
+	padding: 0;
 	width: 100%;
+	table-layout: fixed;
+}
+
+.mw-parser-output .multicol>tr>td,
+.mw-parser-output .multicol>tbody>tr>td {
+	vertical-align: top;
+	border: none;
+	border-inline-start: none;
+	border-inline-end: none;
+}
+
+/* 版权信息样式 */
+
+.mw-parser-output .licenseContainer {
+	box-sizing: border-box;
+	margin-block: 1em 0.25em;
+	clear: both;
+	width: auto;
+	page-break-before: always;
+	break-before: page;
+}
+
+.mw-parser-output .licenseContainer>div:first-of-type {
+	display: table;
+	border: 2px solid var(--border-subtle,#8888aa);
+	border-collapse: collapse;
+	border-spacing: 0 0;
+	empty-cells: hide;
+	box-sizing: border-box;
+	margin-block: 0;
+	margin-inline: auto;
+	width: 100%;
+	background-color: var(--background-color-neutral-subtle,#f7f8ff);
+	color: var(--color-base,#202122);
+}
+
+.mw-parser-output .licenseContainer>div:first-of-type>div:first-child {
+	display: table-row-group;
+}
+
+.mw-parser-output .licenseContainer>div:first-of-type>div:first-child>div:first-child {
+	display: table-row;
+}
+
+.mw-parser-output .licenseContainer>div:first-of-type>div:first-child>div:first-child>div {
+	display: table-cell;
+	padding: 5px;
+	vertical-align: middle;
+	width: auto;
+}
+
+.mw-parser-output .licenseContainer>div:first-of-type>div:first-child>div:first-child>div:first-child {
+	text-align: left;
+}
+
+.mw-parser-output .licenseContainer>div:first-of-type>div:first-child>div:first-child>div:nth-child(2) {
 	text-align: center;
 }
 
-.center * {
-	margin-left: auto;
-	margin-right: auto;
+.mw-parser-output .licenseContainer>div:first-of-type>div:first-child>div:first-child>div:nth-child(2)>div {
+	width: 100%;
 }
 
-.thumbcaption {
+.mw-parser-output .licenseContainer>div:first-of-type>div:first-child>div:first-child>div:nth-child(2)>div:first-child {
+	display: block;
+	margin-block: 0;
+	margin-inline: auto;
 	text-align: left;
-	font-size: 95%;
 }
 
-div.tright {
-	float: right;
-	clear: right;
-	margin: 0.5em 0 0.8em 1.4em;
+.mw-parser-output .licenseContainer>div:first-of-type>div:first-child>div:first-child>div:nth-child(2)>div:nth-child(2) {
+	display: table;
+	border-top: 1px solid var(--border-subtle,#8888aa);
 }
 
-div.tleft {
-	float: left;
-	clear: left;
-	margin: 0.5em 1.4em 0.8em 0;
-}
-
-.small {
-	font-size: 94%;
-}
-
-/* Styles simplified from resources/src/mediawiki.skinning/content.media-common.less */
-.mw-valign-middle {
+.mw-parser-output .licenseContainer>div:first-of-type>div:first-child>div:first-child>div:nth-child(2)>div:nth-child(2)>div {
+	display: table-cell;
 	vertical-align: middle;
 }
 
-.mw-valign-baseline {
-	vertical-align: baseline;
+.mw-parser-output .licenseContainer>div:first-of-type>div:first-child>div:first-child>div:nth-child(2)>div:nth-child(2)>div:first-child {
+	text-align: center;
+	padding: 5px 0;
+	width: 40px;
 }
 
-.mw-valign-sub {
-	vertical-align: sub;
+.mw-parser-output .licenseContainer>div:first-of-type>div:first-child>div:first-child>div:nth-child(2)>div:nth-child(2)>div:nth-child(2) {
+	text-align: left;
+	padding: 5px;
+	font-size: 92%;
 }
 
-.mw-valign-super {
-	vertical-align: super;
+.mw-parser-output .licenseContainer>div:first-of-type>div:first-child>div:first-child>div:nth-child(3) {
+	text-align: right;
 }
 
-.mw-valign-top {
-	vertical-align: top;
+.mw-parser-output .licensetpl {
+	display: none;
 }
 
-.mw-valign-text-top {
-	vertical-align: text-top;
+/* 内联样式归类：隐藏标记与注释文本 */
+
+.epub-hidden-marker {
+	color: transparent !important;
+	font-size: 0 !important;
+	line-height: 0 !important;
+	display: none;
 }
 
-.mw-valign-bottom {
-	vertical-align: bottom;
+.epub-small-blue {
+	color: navy !important;
+	font-size: 83.3333% !important;
 }
 
-.mw-valign-text-bottom {
-	vertical-align: text-bottom;
+.epub-note-red {
+	color: #A22F01 !important;
+	font-size: 95% !important;
 }
 
-.mw-halign-right {
-	margin: 0 0 0.5em 0.5em;
-	clear: right;
-	float: right;
+.epub-muted-red {
+	color: var(--color-destructive--visited,#996666) !important;
 }
 
-.mw-halign-left {
-	margin: 0 0.5em 0.5em 0;
-	clear: left;
-	float: left;
+.epub-large-text {
+	font-size: 1em;
 }
 
-.mw-halign-none {
-	clear: none;
-	float: none;
+.epub-large-blue {
+	color: navy !important;
+	font-size: 115% !important;
 }
 
-.mw-halign-center {
-	margin: 0 auto;
-	display: table;
-	border-collapse: collapse;
-	clear: none;
-	float: none;
+/* 内联样式归类：图片与信息框 */
+
+.epub-license-icon {
+	width: 48px !important;
+	height: 48px !important;
 }
 
+.epub-full-width {
+	width: 100% !important;
+}
+
+.epub-wiki-box {
+	background-color: #f9f9f9 !important;
+	border: 1px solid #aaa !important;
+	color: #000 !important;
+}
+
+.epub-wiki-box-icon {
+	width: 32px !important;
+	height: 29px !important;
+}
+
+.epub-wiki-box-header {
+	width: 100% !important;
+	background-color: #E8F1F7 !important;
+	text-align: center !important;
+	height: 30px !important;
+	padding: 0.5em !important;
+}
+
+.epub-wiki-box-title {
+	color: #464646 !important;
+	font-size: larger !important;
+}
+
+.epub-wiki-box-links {
+	width: 100% !important;
+	background-color: #F7FBFD !important;
+	text-align: center !important;
+}
+
+.epub-title-page {
+	background-color: ghostwhite !important;
+	text-align: center !important;
+	margin-inline: auto !important;
+	text-indent: 0 !important;
+}
