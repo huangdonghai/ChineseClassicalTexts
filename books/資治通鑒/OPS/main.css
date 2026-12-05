@@ -1,0 +1,258 @@
+/* 脂硯齋重評石頭記 — EPUB 样式 */
+:root {
+    /* 纸张与正文 */
+    --paper-color: #F4EFE3;
+    --text-color: #29251F;
+
+    /* 注释与批语 */
+    --interlinear-note-color: #75634B; /* 行间注*/
+    --inline-note-color: #526C62;      /* 行内双行夹注  */
+    --margin-note-color: #9A4037;    /* 眉批 */
+    --collation-note-color: #746B82;   /* 校勘记 */
+
+    /* 古籍标记 */
+    --proper-name-color: #65594B;      /* 专名号 */
+    --book-title-color: #65594B;       /* 书名号 */
+    --emphasis-mark-color: #B34A3C;    /* 朱笔圈点 */
+    --uncertain-text-color: #A18C70;   /* 缺字、存疑 */
+
+    /* 版式元素 */
+    --header-color: #948675;           /* 页眉 */
+    --footer-color: #948675;           /* 页脚 */
+    --rule-color: #D5CABB;             /* 界栏 */
+
+    /* 阅读标注 */
+    --highlight-color: #E9D8A2;
+}
+
+/* 基础 */
+body {
+	font-family: st;
+	line-height: 1.2;
+	text-align: justify;
+}
+
+/* 正文 */
+.body-text {
+	text-indent: 2rem;
+	margin-inline: 0;
+}
+
+dl {
+	margin-inline: 2rem;
+	text-indent: 0rem;
+	margin-block: 0;
+}
+
+/* 异文提示（由内嵌 <style> 合并） */
+.mw-parser-output .variant-text {
+	color:light-dark(black,white);
+	border-bottom:1px dotted red;
+	background:light-dark(linen,#311);
+	cursor:pointer;
+	position:relative;
+}
+.mw-parser-output .variant-tooltip {
+	display:none;
+	position:absolute;
+	bottom:100%;
+	left:50%;
+	transform:translateX(-50%);
+	background:#333;
+	color:#fff;
+	padding:3px 8px;
+	border-radius:4px;
+	white-space:nowrap;
+	font-size:0.9em;
+	z-index:100;
+}
+.mw-parser-output .variant-text:hover .variant-tooltip, .mw-parser-output .variant-text:focus .variant-tooltip, .mw-parser-output .variant-text:active .variant-tooltip {
+	display:block;
+}
+
+/* 内联样式归类 */
+.epub-hidden-marker {
+	color:transparent !important;
+	font-size:0px !important;
+	display: none;
+}
+.note {
+	color:var(--inline-note-color) !important;
+	font-weight: normal !important;
+	font-size: 0.75em;
+	font-family: kt;
+	text-indent: 0;
+	-hutu-note-placement: inline;
+}
+.epub-underline-solid {
+	text-decoration:underline !important;
+	-moz-text-decoration-style:solid !important;
+	text-decoration-style:solid !important;
+	text-underline-offset:0.25em !important;
+}
+.epub-title-page {
+	background-color:ghostwhite !important;
+	text-align:center !important;
+	margin-inline:auto !important;
+	text-indent:0 !important;
+}
+
+/* 卷首题头（仿《資治通鑑》典藏本） */
+.juan-head {
+	margin-block: 0 1.2em;
+	margin-inline: 0;
+}
+
+.juan-title {
+	font-family: bt;
+	font-size: 1.0em;
+	font-weight: normal;
+	line-height: 1.25;
+	margin-block: 0 0.9em;
+	margin-inline: 0;
+}
+
+.juan-line {
+	color: #696969;
+	font-size: 0.8em;
+	line-height: 1.5;
+	margin-block: 0.1em;
+	margin-inline: 1rem;
+	text-align: justify;
+	text-indent: 0;
+	display: flow-root;
+}
+
+.juan-line a {
+	color: inherit;
+	text-decoration: underline;
+	text-decoration-thickness: 0.06em;
+	text-underline-offset: 0.12em;
+}
+
+
+.juan-subtitle {
+	font-size: 1.0em;
+	font-weight: normal;
+	line-height: 1.5;
+	margin-block: 0.9em 0.6em;
+	margin-inline: 1.0rem;
+	font-family: bt;
+}
+
+.juan-range {
+	color: #006400;
+	font-size: 0.8em;
+	margin-inline-start: 0.5em;
+}
+
+
+
+/* 章内小标题（王名、年份等），统一各卷 */
+.chapter-heading {
+	font-size: 1em;
+	font-weight: bold;
+	line-height: inherit;
+	margin-block: 1em;
+	margin-inline: 0;
+	text-indent: 0;
+}
+
+
+/* 王 */
+.ruler-heading {
+	color: #111;
+	margin-inline: 2rem;
+}
+
+/* 年 */
+.year-heading {
+	color: #8B4513;
+	margin-inline: 0rem;
+}
+
+/* 评（臣光曰、裴子野論曰等） */
+.commentary {
+	color: #004080;
+	margin-block: 0.6em;
+	margin-inline: 0;
+	text-indent: 2em;
+}
+
+/***********************/
+/*字体*/
+@font-face {
+  font-family: "st";
+  src: local("TsukuMinPr6-M");
+}
+@font-face {
+  font-family: "fs";
+  src: local("仿宋"), local("SotyrFangsong-Regular");
+}
+@font-face {
+  font-family: "kt";
+  src: local("LXGW WenKai Light");
+}
+@font-face {
+  font-family: "ht";
+  src: local("TsukuMinPr6-HV");
+}
+@font-face {
+  font-family: "bt";
+  src: local("TsukuMinPr6-HV");
+}
+
+/* 卷首编注者信息 */
+.juan-credits {
+	width: 100%;
+	table-layout: fixed;
+	border-collapse: collapse;
+	font-size: 0.8em;
+	color: #696969;
+	line-height: 1.5;
+	margin-block: 0.1em;
+	margin-inline: 0;
+}
+
+.juan-credits td {
+	border: 0;
+	padding: 0;
+	text-align: start;
+	vertical-align: top;
+}
+
+.juan-credits .lead {
+	text-align: end;
+	text-wrap: balance;
+}
+
+.juan-credits .annot {
+	width: 8.5em;
+	inline-size: 8.5em;
+	white-space: nowrap;
+	vertical-align: bottom;
+	padding-inline-start: 1.0em;
+}
+
+.juan-credits a {
+	color: inherit;
+	text-decoration: underline;
+	text-decoration-thickness: 0.06em;
+	text-underline-offset: 0.12em;
+}
+
+/* 紀首注（紀名后的说明） */
+.juan-intro {
+	color: #6f6254;
+	font-size: 0.9em;
+	margin-block: 0.6em;
+	margin-inline: 0;
+	padding-inline-start: 0.8em;
+	border-inline-start: 1px solid #cbbfa9;
+	text-indent: 0em;
+}
+
+.juan-intro .note {
+	color: inherit !important;
+	font-size: 1em !important;
+}
