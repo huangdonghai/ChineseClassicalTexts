@@ -31,6 +31,7 @@ body {
 	line-height: 1.2;
 	text-align: justify;
 	writing-mode: vertical-rl;/**/
+	font-synthesis-weight: none;
 }
 
 /* 正文 */
@@ -40,7 +41,7 @@ body {
 }
 
 dl {
-	margin-inline: 2rem;
+	margin-inline-start: 2rem;
 	text-indent: 0rem;
 	margin-block: 0;
 }
@@ -145,6 +146,9 @@ dl {
 	color: #006400;
 	font-size: 0.8em;
 	margin-inline-start: 0.5em;
+	font-family: kt;
+	-hutu-note-placement: inline;
+	line-height: 1.2em;
 }
 
 
@@ -164,12 +168,14 @@ dl {
 .ruler-heading {
 	color: #111;
 	margin-inline: 2rem;
+	font-family: bt;
 }
 
 /* 年 */
 .year-heading {
 	color: #8B4513;
 	margin-inline: 0rem;
+	font-family: bt;
 }
 
 /* 评（臣光曰、裴子野論曰等） */
@@ -211,7 +217,7 @@ dl {
 	color: #696969;
 	line-height: 1.5;
 	margin-block: 0.1em;
-	margin-inline: 0;
+	margin-inline-start: 2rem;
 }
 
 .juan-credits .lead {
@@ -223,6 +229,10 @@ dl {
 	white-space: nowrap;
 	padding-inline-start: 1.0em;
 	align-self: center;
+}
+
+.juan-credits .annot + .lead {
+	text-align: end;
 }
 
 .juan-credits a {
@@ -239,7 +249,7 @@ dl {
 	margin-block: 0.6em;
 	margin-inline: 0;
 	padding-inline-start: 0.8em;
-	border-inline-start: 1px solid #cbbfa9;
+	/*border-inline-start: 1px solid #cbbfa9;*/
 	text-indent: 0em;
 }
 
