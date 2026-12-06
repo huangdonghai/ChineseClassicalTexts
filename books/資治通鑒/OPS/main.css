@@ -30,6 +30,7 @@ body {
 	font-family: st;
 	line-height: 1.2;
 	text-align: justify;
+	writing-mode: vertical-rl;/**/
 }
 
 /* 正文 */
@@ -204,21 +205,13 @@ dl {
 
 /* 卷首编注者信息 */
 .juan-credits {
-	width: 100%;
-	table-layout: fixed;
-	border-collapse: collapse;
+	display: grid;
+	grid-template-columns: 1fr auto;
 	font-size: 0.8em;
 	color: #696969;
 	line-height: 1.5;
 	margin-block: 0.1em;
 	margin-inline: 0;
-}
-
-.juan-credits td {
-	border: 0;
-	padding: 0;
-	text-align: start;
-	vertical-align: top;
 }
 
 .juan-credits .lead {
@@ -227,11 +220,9 @@ dl {
 }
 
 .juan-credits .annot {
-	width: 8.5em;
-	inline-size: 8.5em;
 	white-space: nowrap;
-	vertical-align: bottom;
 	padding-inline-start: 1.0em;
+	align-self: center;
 }
 
 .juan-credits a {
@@ -255,4 +246,22 @@ dl {
 .juan-intro .note {
 	color: inherit !important;
 	font-size: 1em !important;
+}
+
+/* 专名号与书名号 */
+.name,
+.name1 {
+	text-decoration: underline;
+	text-decoration-thickness: 0.06em;
+	text-underline-position: under;
+	text-decoration-style: solid;
+	text-decoration-inset: 0.05em 0.05em;
+}
+
+.book-title {
+	text-decoration: underline;
+	text-decoration-thickness: 0.06em;
+	text-underline-position: under;
+	text-decoration-style: wavy;
+	text-decoration-inset: 0.05em 0.05em;
 }
