@@ -1,4 +1,4 @@
-# ChineseClassicalTexts
+# 中文古籍整理精排
 
 中文古籍 EPUB 电子书仓库，收录以[维基文库](https://zh.wikisource.org)为底本整理的古典文献，并针对竖排（`writing-mode: vertical-rl`）阅读做了排版处理。
 
@@ -54,6 +54,7 @@ GFDL-1.3.txt
 ## 样式与注文
 
 - 九书共用 [books/common/main.css](books/common/main.css)，颜色、字体、字重、字号、行高、缩进、间距、表格、下划线、徽章等参数集中在 `:root`；每个 `var()` 都保留字面 fallback。
+- 配色方案与色值说明见 [books/common/colors.md](books/common/colors.md)，预览图见 [colors.jpg](books/common/colors.jpg)。
 - 各书的 `OPS/main.css` 是指向 `books/common/main.css` 的相对符号链接；本书差异放在该书的 `OPS/local.css`，例如资治通鉴的卷首作者栏。
 - 注文层次：
   - `epub-note-1`：注、集解、单注本。

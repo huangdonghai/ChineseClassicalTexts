@@ -2,7 +2,7 @@
    所有可主題化參數集中在 :root；閱讀器可在書末注入同名變量覆蓋。 */
 
 :root {
-  /* 文字與角色色 */
+  /* 文字與角色色 
   --epub-ink: #1a1a1a;
   --epub-jing: #000000;
   --epub-chuan: #1a1a1a;
@@ -22,7 +22,40 @@
   --epub-paper: transparent;
   --epub-year-heading: #1a1a1a;
   --epub-year-alt: #006400;
-  --epub-badge-text: #ffffff;
+  --epub-badge-text: #ffffff;*/
+
+    /* 文字與角色色 */
+  --epub-ink: #292620;
+  --epub-jing: #201E19;
+  --epub-chuan: #464038;
+
+  /* 三家注：石青、松綠、赭石 */
+  --epub-note-2: #41665A;
+  --epub-note-1: #435E82;
+  --epub-note-3: #8A5B43;
+
+  /* 注釋與批語 */
+  --epub-note-interline: #786248;
+  --epub-note-margin: #99473F;
+  --epub-note-head: #4B6847;
+  --epub-note-tail: #4B6847;
+  --epub-commentary: #993F25;
+  --epub-variant: #70617D;
+
+  /* 輔助色 */
+  --epub-muted: #716B61;
+  --epub-accent: #655849;
+  --epub-link: #315D78;
+  --epub-rule: #B9B0A1;
+  --epub-paper: transparent;
+
+  /* 紀年 */
+  --epub-year-heading: #292620;
+  --epub-year-alt: #536B45;
+
+  /* 反白標記 */
+  --epub-badge-text: #FFFFFF;
+
 
   /* 字體 */
   --epub-font-body: "st";
