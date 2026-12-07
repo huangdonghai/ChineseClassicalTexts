@@ -15,6 +15,7 @@
 
 ```text
 books/
+  common/main.css          # 九书共用样式
   春秋左傳正義/            # 解包后的 EPUB（OPS/、META-INF/、mimetype）
   春秋左傳正義.epub
   脂硯齋重評石頭記/
@@ -28,7 +29,10 @@ GFDL-1.3.txt
 ## 编辑约定
 
 - 修改排版或文字时，直接编辑 `books/<书名>/OPS/` 下的解包文件，并同步更新 `content.opf`、`nav.xhtml`、`toc.ncx` 等内部引用；除非明确要求，不重新打包 `.epub`。
-- 全书采用竖排右起，样式集中在各书的 `OPS/main.css`。
+- 全书采用竖排右起，样式集中在 `books/common/main.css`；各书的 `OPS/main.css` 是指向它的相对符号链接。
+- 打包 EPUB 时需将符号链接解引用为普通 CSS 文件；Windows 检出需开启开发者模式或具备符号链接权限。
+- 部分浏览器直接打开源目录时不跟随符号链接，预览请使用打包后的 EPUB。
+- Windows 检出后若 `OPS/main.css` 目标无法开启，运行 `python books/common/link_windows.py` 重建为 `..\..\common\main.css`；POSIX 可直接使用仓库中的 `/` 分隔目标。
 - `.gitattributes` 将 `*.epub` 声明为 Git LFS 对象。
 - 提交信息与文档使用中文。
 
