@@ -1,0 +1,35 @@
+/* 明通鑑 EPUB 樣式 */
+:root { --inline-note-color:#526C62; --collation-note-color:#746B82; }
+body { font-family: st; line-height:1.2; text-align:justify; writing-mode:vertical-rl; font-synthesis-weight:none; }
+.body-text { text-indent:2rem; margin-inline:0; margin-block:0; }
+.juan-head { margin-block:0 1.2em; margin-inline:0; }
+.juan-title { font-family:bt; font-size:1.0em; font-weight:normal; line-height:1.25; margin-block:0 0.9em; margin-inline:0; }
+.juan-line { color:#696969; font-size:0.8em; line-height:1.5; margin-block:1rem; margin-inline:0.1em; text-align:justify; text-indent:0; display:flow-root; }
+.juan-credits { color:#696969; font-size:0.8em; line-height:1.5; margin-block:1rem; margin-inline:0.1em; text-align:end; text-indent:0; }
+.juan-subtitle { font-size:1.0em; font-weight:normal; line-height:1.5; margin-block:1.0rem; margin-inline:0.9em 0.6em; font-family:bt; }
+.juan-range { color:#006400; font-size:0.8em; margin-inline-start:0.5em; font-family:kt; -hutu-note-placement:inline; line-height:1.2em; }
+.chapter-heading { font-size:1em; font-weight:bold; line-height:inherit; margin-block:1em; margin-inline:0; text-indent:0; }
+.ruler-heading { color:#111; margin-block:2rem; font-family:bt; }
+.year-heading { color:#8B4513; margin-inline:0rem; font-family:bt; }
+.year-alt { color:#006400; font-size:0.8em; font-family:kt; margin-inline-start:0.5em; line-height:1.2em; }
+.section-heading { font-family:bt; font-size:1.05em; font-weight:bold; color:#111; margin-block:0.9em; margin-inline:1rem; }
+.note { color:var(--inline-note-color) !important; font-weight:normal !important; font-size:0.75em; font-family:kt; text-indent:0; -hutu-note-placement:inline; }
+.kaoyi { color:var(--collation-note-color); font-size:0.82em; font-family:kt; -hutu-note-placement:inline; }
+.commentary { color:#004080; margin-block:0.6em; margin-inline:0; text-indent:2em; }
+.toc-heading { font-family:bt; font-size:1em; font-weight:bold; color:#111; margin-block:0.9em; margin-inline:1rem; }
+.toc-list { list-style:none; margin-block:0; margin-inline:1rem; padding:0; }
+.toc-list li { margin-block:0.15em; text-indent:0; }
+.toc-list a { color:inherit; text-decoration:none; }
+.book-intro { color:#5b554b; font-size:0.9em; line-height:1.7; margin-block:1em; margin-inline:0; text-indent:2em; }
+.epub-title-page { text-align:center; margin-inline:auto; text-indent:0; }
+.epub-title-page h1 { font-family:bt; font-weight:normal; font-size:1.6em; margin-block:1.2em 0.8em; }
+.title-author { color:#696969; font-size:0.9em; margin-block:0.6em; }
+.title-credit { color:#696969; font-size:0.8em; margin-block:0.3em; }
+.about-page h1 { font-family:bt; font-weight:normal; font-size:1.2em; margin-block:1em; }
+.about-page p { text-indent:2em; font-size:0.9em; line-height:1.7; margin-block:0.4em; }
+@font-face { font-family:"st"; src:local("TsukuMinPr6-M"); }
+@font-face { font-family:"kt"; src:local("LXGW WenKai Light"); }
+@font-face { font-family:"bt"; src:local("TsukuMinPr6-HV"); }
+
+/* 书名波浪线 */
+.book-title { text-decoration:underline; text-decoration-style:wavy; text-decoration-thickness:0.06em; text-decoration-inset:0.05em 0.05em; }

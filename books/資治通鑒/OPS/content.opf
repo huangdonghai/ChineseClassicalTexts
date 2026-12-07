@@ -6,9 +6,9 @@
 				    <dc:language>zh</dc:language>
 				    <dc:title id="meta-title">資治通鑒 (胡三省音注)</dc:title>
 				    <meta refines="#meta-title" property="title-type">main</meta>
-				    <dc:creator id="meta-sima">司馬光</dc:creator>
+				    <dc:creator id="meta-sima">〔宋〕司馬光</dc:creator>
 				    <meta refines="#meta-sima" property="role" scheme="marc:relators">aut</meta>
-				    <dc:creator id="meta-hu">胡三省</dc:creator>
+				    <dc:creator id="meta-hu">〔元〕胡三省</dc:creator>
 				    <meta refines="#meta-hu" property="role" scheme="marc:relators">ann</meta>
 				    <dc:source>https://zh.wikisource.org/wiki/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%92_%28%E8%83%A1%E4%B8%89%E7%9C%81%E9%9F%B3%E6%B3%A8%29</dc:source>
 				    <dc:rights xml:lang="en">Creative Commons BY-SA 3.0</dc:rights>

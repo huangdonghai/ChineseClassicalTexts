@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<package xmlns="http://www.idpf.org/2007/opf" unique-identifier="uid" version="3.0" xml:lang="zh-Hant" prefix="cc: http://creativecommons.org/ns#">
+<metadata xmlns:dc="http://purl.org/dc/elements/1.1/">
+<dc:identifier id="uid">https://zh.wikisource.org/wiki/%E5%BE%8C%E6%BC%A2%E6%9B%B8</dc:identifier>
+<meta property="dcterms:modified">2026-12-07T03:26:39Z</meta>
+<dc:language>zh</dc:language>
+<dc:title id="meta-title">後漢書</dc:title>
+<meta refines="#meta-title" property="title-type">main</meta>
+<dc:creator id="meta-fanye">〔南朝宋〕范曄</dc:creator>
+<meta refines="#meta-fanye" property="role" scheme="marc:relators">aut</meta>
+<dc:creator id="meta-simabiao">〔晉〕司馬彪</dc:creator>
+<meta refines="#meta-simabiao" property="role" scheme="marc:relators">aut</meta>
+<dc:creator id="meta-liuzhao">〔南朝梁〕劉昭</dc:creator>
+<meta refines="#meta-liuzhao" property="role" scheme="marc:relators">ann</meta>
+<dc:creator id="meta-lixian">〔唐〕李賢</dc:creator>
+<meta refines="#meta-lixian" property="role" scheme="marc:relators">ann</meta>
+<dc:source>https://zh.wikisource.org/wiki/%E5%BE%8C%E6%BC%A2%E6%9B%B8</dc:source>
+<dc:rights xml:lang="en">Creative Commons BY-SA 3.0</dc:rights>
+<link rel="cc:license" href="http://creativecommons.org/licenses/by-sa/3.0/"/>
+<dc:rights xml:lang="en">GNU Free Documentation License</dc:rights>
+<link rel="cc:license" href="http://www.gnu.org/copyleft/fdl.html"/>
+<dc:contributor id="meta-bkp">Wikisource</dc:contributor>
+<meta refines="#meta-bkp" property="role" scheme="marc:relators">bkp</meta>
+<meta name="cover" content="cover-image"/>
+<meta name="primary-writing-mode" content="vertical-rl"/>
+</metadata>
+<manifest>
+<item href="nav.xhtml" id="nav" media-type="application/xhtml+xml" properties="nav"/>
+<item href="toc.ncx" id="ncx" media-type="application/x-dtbncx+xml"/>
+<item id="cover-page" href="cover.xhtml" media-type="application/xhtml+xml"/>
+<item id="cover-image" href="images/cover.jpg" media-type="image/jpeg" properties="cover-image"/>
+<item id="title" href="title.xhtml" media-type="application/xhtml+xml"/>
+<item id="mainCss" href="main.css" media-type="text/css"/>
+<item id="c0" href="c0.xhtml" media-type="application/xhtml+xml"/>
+<item id="c1" href="c1.xhtml" media-type="application/xhtml+xml"/>
+<item id="c2" href="c2.xhtml" media-type="application/xhtml+xml"/>
+<item id="c3" href="c3.xhtml" media-type="application/xhtml+xml"/>
+<item id="c4" href="c4.xhtml" media-type="application/xhtml+xml"/>
+<item id="c5" href="c5.xhtml" media-type="application/xhtml+xml"/>
+<item id="c6" href="c6.xhtml" media-type="application/xhtml+xml"/>
+<item id="c7" href="c7.xhtml" media-type="application/xhtml+xml"/>
+<item id="c8" href="c8.xhtml" media-type="application/xhtml+xml"/>
+<item id="c9" href="c9.xhtml" media-type="application/xhtml+xml"/>
+<item id="c10" href="c10.xhtml" media-type="application/xhtml+xml"/>
+<item id="c11" href="c11.xhtml" media-type="application/xhtml+xml"/>
+<item id="c12" href="c12.xhtml" media-type="application/xhtml+xml"/>
+<item id="c13" href="c13.xhtml" media-type="application/xhtml+xml"/>
+<item id="c14" href="c14.xhtml" media-type="application/xhtml+xml"/>
+<item id="c15" href="c15.xhtml" media-type="application/xhtml+xml"/>
+<item id="c16" href="c16.xhtml" media-type="application/xhtml+xml"/>
+<item id="c17" href="c17.xhtml" media-type="application/xhtml+xml"/>
+<item id="c18" href="c18.xhtml" media-type="application/xhtml+xml"/>
+<item id="c19" href="c19.xhtml" media-type="application/xhtml+xml"/>
+<item id="c20" href="c20.xhtml" media-type="application/xhtml+xml"/>
+<item id="c21" href="c21.xhtml" media-type="application/xhtml+xml"/>
+<item id="c22" href="c22.xhtml" media-type="application/xhtml+xml"/>
+<item id="c23" href="c23.xhtml" media-type="application/xhtml+xml"/>
+<item id="c24" href="c24.xhtml" media-type="application/xhtml+xml"/>
+<item id="c25" href="c25.xhtml" media-type="application/xhtml+xml"/>
+<item id="c26" href="c26.xhtml" media-type="application/xhtml+xml"/>
+<item id="c27" href="c27.xhtml" media-type="application/xhtml+xml"/>
+<item id="c28" href="c28.xhtml" media-type="application/xhtml+xml"/>
+<item id="c29" href="c29.xhtml" media-type="application/xhtml+xml"/>
+<item id="c30" href="c30.xhtml" media-type="application/xhtml+xml"/>
+<item id="c31" href="c31.xhtml" media-type="application/xhtml+xml"/>
+<item id="c32" href="c32.xhtml" media-type="application/xhtml+xml"/>
+<item id="c33" href="c33.xhtml" media-type="application/xhtml+xml"/>
+<item id="c34" href="c34.xhtml" media-type="application/xhtml+xml"/>
+<item id="c35" href="c35.xhtml" media-type="application/xhtml+xml"/>
+<item id="c36" href="c36.xhtml" media-type="application/xhtml+xml"/>
+<item id="c37" href="c37.xhtml" media-type="application/xhtml+xml"/>
+<item id="c38" href="c38.xhtml" media-type="application/xhtml+xml"/>
+<item id="c39" href="c39.xhtml" media-type="application/xhtml+xml"/>
+<item id="c40" href="c40.xhtml" media-type="application/xhtml+xml"/>
+<item id="c41" href="c41.xhtml" media-type="application/xhtml+xml"/>
+<item id="c42" href="c42.xhtml" media-type="application/xhtml+xml"/>
+<item id="c43" href="c43.xhtml" media-type="application/xhtml+xml"/>
+<item id="c44" href="c44.xhtml" media-type="application/xhtml+xml"/>
+<item id="c45" href="c45.xhtml" media-type="application/xhtml+xml"/>
+<item id="c46" href="c46.xhtml" media-type="application/xhtml+xml"/>
+<item id="c47" href="c47.xhtml" media-type="application/xhtml+xml"/>
+<item id="c48" href="c48.xhtml" media-type="application/xhtml+xml"/>
+<item id="c49" href="c49.xhtml" media-type="application/xhtml+xml"/>
+<item id="c50" href="c50.xhtml" media-type="application/xhtml+xml"/>
+<item id="c51" href="c51.xhtml" media-type="application/xhtml+xml"/>
+<item id="c52" href="c52.xhtml" media-type="application/xhtml+xml"/>
+<item id="c53" href="c53.xhtml" media-type="application/xhtml+xml"/>
+<item id="c54" href="c54.xhtml" media-type="application/xhtml+xml"/>
+<item id="c55" href="c55.xhtml" media-type="application/xhtml+xml"/>
+<item id="c56" href="c56.xhtml" media-type="application/xhtml+xml"/>
+<item id="c57" href="c57.xhtml" media-type="application/xhtml+xml"/>
+<item id="c58" href="c58.xhtml" media-type="application/xhtml+xml"/>
+<item id="c59" href="c59.xhtml" media-type="application/xhtml+xml"/>
+<item id="c60" href="c60.xhtml" media-type="application/xhtml+xml"/>
+<item id="c61" href="c61.xhtml" media-type="application/xhtml+xml"/>
+<item id="c62" href="c62.xhtml" media-type="application/xhtml+xml"/>
+<item id="c63" href="c63.xhtml" media-type="application/xhtml+xml"/>
+<item id="c64" href="c64.xhtml" media-type="application/xhtml+xml"/>
+<item id="c65" href="c65.xhtml" media-type="application/xhtml+xml"/>
+<item id="c66" href="c66.xhtml" media-type="application/xhtml+xml"/>
+<item id="c67" href="c67.xhtml" media-type="application/xhtml+xml"/>
+<item id="c68" href="c68.xhtml" media-type="application/xhtml+xml"/>
+<item id="c69" href="c69.xhtml" media-type="application/xhtml+xml"/>
+<item id="c70" href="c70.xhtml" media-type="application/xhtml+xml"/>
+<item id="c71" href="c71.xhtml" media-type="application/xhtml+xml"/>
+<item id="c72" href="c72.xhtml" media-type="application/xhtml+xml"/>
+<item id="c73" href="c73.xhtml" media-type="application/xhtml+xml"/>
+<item id="c74" href="c74.xhtml" media-type="application/xhtml+xml"/>
+<item id="c75" href="c75.xhtml" media-type="application/xhtml+xml"/>
+<item id="c76" href="c76.xhtml" media-type="application/xhtml+xml"/>
+<item id="c77" href="c77.xhtml" media-type="application/xhtml+xml"/>
+<item id="c78" href="c78.xhtml" media-type="application/xhtml+xml"/>
+<item id="c79" href="c79.xhtml" media-type="application/xhtml+xml"/>
+<item id="c80" href="c80.xhtml" media-type="application/xhtml+xml"/>
+<item id="c81" href="c81.xhtml" media-type="application/xhtml+xml"/>
+<item id="c82" href="c82.xhtml" media-type="application/xhtml+xml"/>
+<item id="c83" href="c83.xhtml" media-type="application/xhtml+xml"/>
+<item id="c84" href="c84.xhtml" media-type="application/xhtml+xml"/>
+<item id="c85" href="c85.xhtml" media-type="application/xhtml+xml"/>
+<item id="c86" href="c86.xhtml" media-type="application/xhtml+xml"/>
+<item id="c87" href="c87.xhtml" media-type="application/xhtml+xml"/>
+<item id="c88" href="c88.xhtml" media-type="application/xhtml+xml"/>
+<item id="c89" href="c89.xhtml" media-type="application/xhtml+xml"/>
+<item id="c90" href="c90.xhtml" media-type="application/xhtml+xml"/>
+<item id="c91" href="c91.xhtml" media-type="application/xhtml+xml"/>
+<item id="c92" href="c92.xhtml" media-type="application/xhtml+xml"/>
+<item id="c93" href="c93.xhtml" media-type="application/xhtml+xml"/>
+<item id="c94" href="c94.xhtml" media-type="application/xhtml+xml"/>
+<item id="c95" href="c95.xhtml" media-type="application/xhtml+xml"/>
+<item id="c96" href="c96.xhtml" media-type="application/xhtml+xml"/>
+<item id="c97" href="c97.xhtml" media-type="application/xhtml+xml"/>
+<item id="c98" href="c98.xhtml" media-type="application/xhtml+xml"/>
+<item id="c99" href="c99.xhtml" media-type="application/xhtml+xml"/>
+<item id="c100" href="c100.xhtml" media-type="application/xhtml+xml"/>
+<item id="c101" href="c101.xhtml" media-type="application/xhtml+xml"/>
+<item id="c102" href="c102.xhtml" media-type="application/xhtml+xml"/>
+<item id="c103" href="c103.xhtml" media-type="application/xhtml+xml"/>
+<item id="c104" href="c104.xhtml" media-type="application/xhtml+xml"/>
+<item id="c105" href="c105.xhtml" media-type="application/xhtml+xml"/>
+<item id="c106" href="c106.xhtml" media-type="application/xhtml+xml"/>
+<item id="c107" href="c107.xhtml" media-type="application/xhtml+xml"/>
+<item id="c108" href="c108.xhtml" media-type="application/xhtml+xml"/>
+<item id="c109" href="c109.xhtml" media-type="application/xhtml+xml"/>
+<item id="c110" href="c110.xhtml" media-type="application/xhtml+xml"/>
+<item id="c111" href="c111.xhtml" media-type="application/xhtml+xml"/>
+<item id="c112" href="c112.xhtml" media-type="application/xhtml+xml"/>
+<item id="c113" href="c113.xhtml" media-type="application/xhtml+xml"/>
+<item id="c114" href="c114.xhtml" media-type="application/xhtml+xml"/>
+<item id="c115" href="c115.xhtml" media-type="application/xhtml+xml"/>
+<item id="c116" href="c116.xhtml" media-type="application/xhtml+xml"/>
+<item id="c117" href="c117.xhtml" media-type="application/xhtml+xml"/>
+<item id="c118" href="c118.xhtml" media-type="application/xhtml+xml"/>
+<item id="c119" href="c119.xhtml" media-type="application/xhtml+xml"/>
+<item id="c120" href="c120.xhtml" media-type="application/xhtml+xml"/>
+<item id="c121" href="c121.xhtml" media-type="application/xhtml+xml"/>
+<item id="c122" href="c122.xhtml" media-type="application/xhtml+xml"/>
+<item id="c123" href="c123.xhtml" media-type="application/xhtml+xml"/>
+<item id="c124" href="c124.xhtml" media-type="application/xhtml+xml"/>
+<item id="c125" href="c125.xhtml" media-type="application/xhtml+xml"/>
+<item id="c126" href="c126.xhtml" media-type="application/xhtml+xml"/>
+<item id="c127" href="c127.xhtml" media-type="application/xhtml+xml"/>
+<item id="c128" href="c128.xhtml" media-type="application/xhtml+xml"/>
+<item id="c129" href="c129.xhtml" media-type="application/xhtml+xml"/>
+<item id="c130" href="c130.xhtml" media-type="application/xhtml+xml"/>
+<item id="c131" href="c131.xhtml" media-type="application/xhtml+xml"/>
+<item id="about" href="about.xhtml" media-type="application/xhtml+xml"/>
+</manifest>
+<spine toc="ncx" page-progression-direction="rtl"><itemref idref="cover-page"/><itemref idref="title"/><itemref idref="c0"/><itemref idref="c1"/><itemref idref="c2"/><itemref idref="c3"/><itemref idref="c4"/><itemref idref="c5"/><itemref idref="c6"/><itemref idref="c7"/><itemref idref="c8"/><itemref idref="c9"/><itemref idref="c10"/><itemref idref="c11"/><itemref idref="c12"/><itemref idref="c13"/><itemref idref="c14"/><itemref idref="c15"/><itemref idref="c16"/><itemref idref="c17"/><itemref idref="c18"/><itemref idref="c19"/><itemref idref="c20"/><itemref idref="c21"/><itemref idref="c22"/><itemref idref="c23"/><itemref idref="c24"/><itemref idref="c25"/><itemref idref="c26"/><itemref idref="c27"/><itemref idref="c28"/><itemref idref="c29"/><itemref idref="c30"/><itemref idref="c31"/><itemref idref="c32"/><itemref idref="c33"/><itemref idref="c34"/><itemref idref="c35"/><itemref idref="c36"/><itemref idref="c37"/><itemref idref="c38"/><itemref idref="c39"/><itemref idref="c40"/><itemref idref="c41"/><itemref idref="c42"/><itemref idref="c43"/><itemref idref="c44"/><itemref idref="c45"/><itemref idref="c46"/><itemref idref="c47"/><itemref idref="c48"/><itemref idref="c49"/><itemref idref="c50"/><itemref idref="c51"/><itemref idref="c52"/><itemref idref="c53"/><itemref idref="c54"/><itemref idref="c55"/><itemref idref="c56"/><itemref idref="c57"/><itemref idref="c58"/><itemref idref="c59"/><itemref idref="c60"/><itemref idref="c61"/><itemref idref="c62"/><itemref idref="c63"/><itemref idref="c64"/><itemref idref="c65"/><itemref idref="c66"/><itemref idref="c67"/><itemref idref="c68"/><itemref idref="c69"/><itemref idref="c70"/><itemref idref="c71"/><itemref idref="c72"/><itemref idref="c73"/><itemref idref="c74"/><itemref idref="c75"/><itemref idref="c76"/><itemref idref="c77"/><itemref idref="c78"/><itemref idref="c79"/><itemref idref="c80"/><itemref idref="c81"/><itemref idref="c82"/><itemref idref="c83"/><itemref idref="c84"/><itemref idref="c85"/><itemref idref="c86"/><itemref idref="c87"/><itemref idref="c88"/><itemref idref="c89"/><itemref idref="c90"/><itemref idref="c91"/><itemref idref="c92"/><itemref idref="c93"/><itemref idref="c94"/><itemref idref="c95"/><itemref idref="c96"/><itemref idref="c97"/><itemref idref="c98"/><itemref idref="c99"/><itemref idref="c100"/><itemref idref="c101"/><itemref idref="c102"/><itemref idref="c103"/><itemref idref="c104"/><itemref idref="c105"/><itemref idref="c106"/><itemref idref="c107"/><itemref idref="c108"/><itemref idref="c109"/><itemref idref="c110"/><itemref idref="c111"/><itemref idref="c112"/><itemref idref="c113"/><itemref idref="c114"/><itemref idref="c115"/><itemref idref="c116"/><itemref idref="c117"/><itemref idref="c118"/><itemref idref="c119"/><itemref idref="c120"/><itemref idref="c121"/><itemref idref="c122"/><itemref idref="c123"/><itemref idref="c124"/><itemref idref="c125"/><itemref idref="c126"/><itemref idref="c127"/><itemref idref="c128"/><itemref idref="c129"/><itemref idref="c130"/><itemref idref="c131"/><itemref idref="about"/></spine>
+</package>

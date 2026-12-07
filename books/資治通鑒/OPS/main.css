@@ -89,8 +89,8 @@ dl {
 .epub-underline-solid {
 	text-decoration:underline !important;
 	-moz-text-decoration-style:solid !important;
+	text-decoration-inset: 0.05em 0.05em;
 	text-decoration-style:solid !important;
-	text-underline-offset:0.25em !important;
 }
 .epub-title-page {
 	background-color:ghostwhite !important;
@@ -129,7 +129,6 @@ dl {
 	color: inherit;
 	text-decoration: underline;
 	text-decoration-thickness: 0.06em;
-	text-underline-offset: 0.12em;
 }
 
 
@@ -239,7 +238,6 @@ dl {
 	color: inherit;
 	text-decoration: underline;
 	text-decoration-thickness: 0.06em;
-	text-underline-offset: 0.12em;
 }
 
 /* 紀首注（紀名后的说明） */
@@ -263,7 +261,6 @@ dl {
 .name1 {
 	text-decoration: underline;
 	text-decoration-thickness: 0.06em;
-	text-underline-position: under;
 	text-decoration-style: solid;
 	text-decoration-inset: 0.05em 0.05em;
 }
@@ -271,7 +268,14 @@ dl {
 .book-title {
 	text-decoration: underline;
 	text-decoration-thickness: 0.06em;
-	text-underline-position: under;
 	text-decoration-style: wavy;
 	text-decoration-inset: 0.05em 0.05em;
 }
+
+
+/* 目录页 */
+.toc-heading { font-family:bt; font-size:1em; font-weight:bold; color:#111; margin-block:0.9em; margin-inline:1rem; }
+.toc-list { list-style:none; margin-block:0; margin-inline:1rem; padding:0; }
+.toc-list li { margin-block:0.15em; text-indent:0; }
+.toc-list a { color:inherit; text-decoration:none; }
+.book-intro { color:#5b554b; font-size:0.9em; line-height:1.7; margin-block:1em; margin-inline:0; text-indent:2em; }

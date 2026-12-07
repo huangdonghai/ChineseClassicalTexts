@@ -131,7 +131,7 @@ body {
 	display: inline-block;
 	text-indent: 0;
 	border: 0.05em solid currentColor;
-	border-radius: 2px;
+	border-radius: 0.1em;
 	color: #fff;
 	font-size: 0.9em;
 	line-height: 1;
@@ -154,12 +154,26 @@ body {
 }
 
 .epub-badge-shu {
-	background-color: #744848;
-	border-color: #744848;
-	font-size: 1.0em;
-  padding-inline-start: 0.1em;
-  padding-inline-end: 0.1em;
-  padding-block: 0.1em;
+	/*background-color: #744848;
+	border-color: #744848;*/
+	color: #744848;
+}
+
+/* Hutu 支持内联注时保留放大版；其他阅读器与“注”徽章同大 */
+@supports (-hutu-note-placement: inline) {
+	.epub-badge-shu {
+		font-size: 1.0em;
+		padding-inline-start: 0.1em;
+		padding-inline-end: 0.1em;
+		padding-block: 0.1em;
+		
+		background-color: #744848;
+		border-color: #744848;
+		border-radius: 0.6em;
+		border: 0.1em solid #744848;
+		color: white;
+		/*color: #744848;*/
+	}
 }
 
 .epub-small-blue.epub-note-in-shu {
@@ -282,4 +296,16 @@ body {
 	font-size: 0.75em;
 	text-indent: 0;
 	margin-block: 0.25em 0;
+}
+
+
+
+/* 正文内容页的无 class 标题不超过 1em */
+.mw-parser-output h1:not([class]),
+.mw-parser-output h2:not([class]),
+.mw-parser-output h3:not([class]),
+.mw-parser-output h4:not([class]),
+.mw-parser-output h5:not([class]),
+.mw-parser-output h6:not([class]) {
+	font-size: 1em;
 }
