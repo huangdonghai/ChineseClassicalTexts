@@ -20,26 +20,26 @@
   --epub-link: #004080;
   --epub-rule: #999999;
   --epub-paper: transparent;
-  --epub-year-heading: #8B4513;
+  --epub-year-heading: #1a1a1a;
   --epub-year-alt: #006400;
   --epub-badge-text: #ffffff;
 
   /* 字體 */
-  --epub-font-body: "st", "Songti SC", "SimSun", "STSong", serif;
-  --epub-font-jing: "st", "Songti SC", "SimSun", "STSong", serif;
-  --epub-font-chuan: "st", "Songti SC", "SimSun", "STSong", serif;
-  --epub-font-note-1: "kt", "Kaiti SC", "KaiTi", "STKaiti", serif;
-  --epub-font-note-2: "kt", "Kaiti SC", "KaiTi", "STKaiti", serif;
-  --epub-font-note-3: "kt", "Kaiti SC", "KaiTi", "STKaiti", serif;
-  --epub-font-note-interline: "kt", "Kaiti SC", "KaiTi", "STKaiti", serif;
-  --epub-font-note-margin: "kt", "Kaiti SC", "KaiTi", "STKaiti", serif;
-  --epub-font-note-head: "kt", "Kaiti SC", "KaiTi", "STKaiti", serif;
-  --epub-font-note-tail: "kt", "Kaiti SC", "KaiTi", "STKaiti", serif;
-  --epub-font-commentary: "kt", "Kaiti SC", "KaiTi", "STKaiti", serif;
-  --epub-font-variant: "kt", "Kaiti SC", "KaiTi", "STKaiti", serif;
-  --epub-font-heading: "bt", "Kaiti SC", "KaiTi", "STKaiti", serif;
-  --epub-font-badge: "PingFang SC", "Microsoft YaHei", sans-serif;
-  --epub-font-table: "st", "Songti SC", "SimSun", "STSong", serif;
+  --epub-font-body: "st";
+  --epub-font-jing: "st";
+  --epub-font-chuan: "st";
+  --epub-font-note-1: "kt";
+  --epub-font-note-2: "kt";
+  --epub-font-note-3: "kt";
+  --epub-font-note-interline: "kt";
+  --epub-font-note-margin: "kt";
+  --epub-font-note-head: "kt";
+  --epub-font-note-tail: "kt";
+  --epub-font-commentary: "kt";
+  --epub-font-variant: "kt";
+  --epub-font-heading: "bt";
+  --epub-font-badge: "bt";
+  --epub-font-table: "st";
 
   /* 字重 */
   --epub-weight-body: 400;
@@ -78,7 +78,7 @@
   --epub-book-intro-size: 0.9em;
   --epub-juan-intro-size: 0.9em;
   --epub-table-size: 0.85em;
-  --epub-badge-size: 0.9em;
+  --epub-badge-size: 1.0em;
 
   /* 版式 */
   --epub-line-height: 1.5;
@@ -105,6 +105,13 @@
   --epub-badge-padding: 0.05em;
   --epub-badge-radius: 0.1em;
 }
+
+@supports not (-hutu-note-placement: margin) {
+  :root {
+    --epub-margin-note-space: 8px;
+  }
+}
+
 
 @property --parent-color {
   syntax: "<color>";
@@ -144,8 +151,8 @@ body {
   color: var(--epub-ink, #1a1a1a);
   background-color: transparent;
   background-color: var(--epub-paper, transparent);
-  font-family: "st", "Songti SC", "SimSun", "STSong", serif;
-  font-family: var(--epub-font-body, "st", "Songti SC", "SimSun", "STSong", serif);
+  font-family: "st";
+  font-family: var(--epub-font-body, "st");
   font-size: 1em;
   font-size: var(--epub-body-size, 1em);
   font-weight: 400;
@@ -158,7 +165,7 @@ body {
   writing-mode: vertical-rl;
   font-synthesis-weight: none;
   margin-block: 0;
-  margin-inline: 0;
+  /*margin-inline: 0;*/
 }
 
 body.epub-has-margin-notes {
@@ -173,8 +180,8 @@ body.epub-has-margin-notes.epub-title-page {
 }
 
 h1, h2, h3, h4, h5, h6 {
-  font-family: "bt", "Kaiti SC", "KaiTi", "STKaiti", serif;
-  font-family: var(--epub-font-heading, "bt", "Kaiti SC", "KaiTi", "STKaiti", serif);
+  font-family: "bt";
+  font-family: var(--epub-font-heading, "bt");
   font-weight: 700;
   font-weight: var(--epub-weight-heading, 700);
   line-height: 1.25;
@@ -265,19 +272,21 @@ nav ol {
 .epub-jing {
   color: #000000;
   color: var(--epub-jing, #000000);
-  font-family: "st", "Songti SC", "SimSun", "STSong", serif;
-  font-family: var(--epub-font-jing, "st", "Songti SC", "SimSun", "STSong", serif);
+  font-family: "st";
+  font-family: var(--epub-font-jing, "st");
   font-weight: 400;
   font-weight: var(--epub-weight-jing, 400);
+	text-indent: 2em;
 }
 
 .epub-chuan {
   color: #1a1a1a;
   color: var(--epub-chuan, #1a1a1a);
-  font-family: "st", "Songti SC", "SimSun", "STSong", serif;
-  font-family: var(--epub-font-chuan, "st", "Songti SC", "SimSun", "STSong", serif);
+  font-family: "st";
+  font-family: var(--epub-font-chuan, "st");
   font-weight: 400;
   font-weight: var(--epub-weight-chuan, 400);
+	text-indent: 2em;
 }
 
 .epub-large {
@@ -321,8 +330,8 @@ nav ol {
 }
 
 .epub-pua {
-  font-family: "st", "Songti SC", "SimSun", "STSong", serif;
-  font-family: var(--epub-font-body, "st", "Songti SC", "SimSun", "STSong", serif);
+  font-family: "st";
+  font-family: var(--epub-font-body, "st");
 }
 
 /* 注與批語 */
@@ -338,8 +347,8 @@ nav ol {
 .epub-note-1 {
   color: #526C62;
   color: var(--epub-note-1, #526C62);
-  font-family: "kt", "Kaiti SC", "KaiTi", "STKaiti", serif;
-  font-family: var(--epub-font-note-1, "kt", "Kaiti SC", "KaiTi", "STKaiti", serif);
+  font-family: "kt";
+  font-family: var(--epub-font-note-1, "kt");
   font-weight: 400;
   font-weight: var(--epub-weight-note-1, 400);
   -hutu-note-placement: inline;
@@ -349,8 +358,8 @@ nav ol {
 .epub-note-2 {
   color: #000080;
   color: var(--epub-note-2, #000080);
-  font-family: "kt", "Kaiti SC", "KaiTi", "STKaiti", serif;
-  font-family: var(--epub-font-note-2, "kt", "Kaiti SC", "KaiTi", "STKaiti", serif);
+  font-family: "kt";
+  font-family: var(--epub-font-note-2, "kt");
   font-weight: 400;
   font-weight: var(--epub-weight-note-2, 400);
   -hutu-note-placement: inline;
@@ -360,8 +369,8 @@ nav ol {
 .epub-note-3 {
   color: #996666;
   color: var(--epub-note-3, #996666);
-  font-family: "kt", "Kaiti SC", "KaiTi", "STKaiti", serif;
-  font-family: var(--epub-font-note-3, "kt", "Kaiti SC", "KaiTi", "STKaiti", serif);
+  font-family: "kt";
+  font-family: var(--epub-font-note-3, "kt");
   font-weight: 400;
   font-weight: var(--epub-weight-note-3, 400);
   -hutu-note-placement: inline;
@@ -376,8 +385,8 @@ nav ol {
 .epub-note-interline {
   color: #75634B;
   color: var(--epub-note-interline, #75634B);
-  font-family: "kt", "Kaiti SC", "KaiTi", "STKaiti", serif;
-  font-family: var(--epub-font-note-interline, "kt", "Kaiti SC", "KaiTi", "STKaiti", serif);
+  font-family: "kt";
+  font-family: var(--epub-font-note-interline, "kt");
   font-size: 0.75rem;
   font-size: var(--epub-note-interline-size, 0.75rem);
   font-weight: 400;
@@ -392,8 +401,8 @@ nav ol {
 .epub-note-margin {
   color: #9A4037;
   color: var(--epub-note-margin, #9A4037);
-  font-family: "kt", "Kaiti SC", "KaiTi", "STKaiti", serif;
-  font-family: var(--epub-font-note-margin, "kt", "Kaiti SC", "KaiTi", "STKaiti", serif);
+  font-family: "kt";
+  font-family: var(--epub-font-note-margin, "kt");
   font-size: 0.75rem;
   font-size: var(--epub-note-margin-size, 0.75rem);
   font-weight: 400;
@@ -410,8 +419,8 @@ nav ol {
 .epub-note-head {
   color: #006400;
   color: var(--epub-note-head, #006400);
-  font-family: "kt", "Kaiti SC", "KaiTi", "STKaiti", serif;
-  font-family: var(--epub-font-note-head, "kt", "Kaiti SC", "KaiTi", "STKaiti", serif);
+  font-family: "kt";
+  font-family: var(--epub-font-note-head, "kt");
   font-weight: 400;
   font-weight: var(--epub-weight-note-head, 400);
   --parent-color: var(--epub-note-head);
@@ -420,15 +429,15 @@ nav ol {
 .epub-note-tail {
   color: #006400;
   color: var(--epub-note-tail, #006400);
-  font-family: "kt", "Kaiti SC", "KaiTi", "STKaiti", serif;
-  font-family: var(--epub-font-note-tail, "kt", "Kaiti SC", "KaiTi", "STKaiti", serif);
+  font-family: "kt";
+  font-family: var(--epub-font-note-tail, "kt");
   font-weight: 400;
   font-weight: var(--epub-weight-note-tail, 400);
   --parent-color: var(--epub-note-tail);
 }
 
 .epub-note-para {
-  text-indent: 0;
+  text-indent: 2em;
   margin-block: 0.5em;
   margin-block: var(--epub-note-gap, 0.5em);
   margin-inline: 0;
@@ -445,8 +454,8 @@ nav ol {
 .epub-editor-note {
   color: #996666;
   color: var(--epub-note-3, #996666);
-  font-family: "kt", "Kaiti SC", "KaiTi", "STKaiti", serif;
-  font-family: var(--epub-font-note-3, "kt", "Kaiti SC", "KaiTi", "STKaiti", serif);
+  font-family: "kt";
+  font-family: var(--epub-font-note-3, "kt");
   font-size: 0.75em;
   font-weight: 400;
 }
@@ -459,8 +468,8 @@ nav ol {
 .epub-notes-heading {
   color: #1a1a1a;
   color: var(--epub-ink, #1a1a1a);
-  font-family: "bt", "Kaiti SC", "KaiTi", "STKaiti", serif;
-  font-family: var(--epub-font-heading, "bt", "Kaiti SC", "KaiTi", "STKaiti", serif);
+  font-family: "bt";
+  font-family: var(--epub-font-heading, "bt");
   font-size: 1em;
   font-size: var(--epub-heading-size, 1em);
   font-weight: 400;
@@ -472,8 +481,8 @@ nav ol {
 .epub-commentary {
   color: #A22F01;
   color: var(--epub-commentary, #A22F01);
-  font-family: "kt", "Kaiti SC", "KaiTi", "STKaiti", serif;
-  font-family: var(--epub-font-commentary, "kt", "Kaiti SC", "KaiTi", "STKaiti", serif);
+  font-family: "kt";
+  font-family: var(--epub-font-commentary, "kt");
   font-size: 0.95em;
   font-size: var(--epub-commentary-size, 0.95em);
   font-weight: 400;
@@ -490,8 +499,8 @@ p.epub-commentary {
 .epub-variant {
   color: #746B82;
   color: var(--epub-variant, #746B82);
-  font-family: "kt", "Kaiti SC", "KaiTi", "STKaiti", serif;
-  font-family: var(--epub-font-variant, "kt", "Kaiti SC", "KaiTi", "STKaiti", serif);
+  font-family: "kt";
+  font-family: var(--epub-font-variant, "kt");
   font-size: 0.75rem;
   font-size: var(--epub-variant-size, 0.75rem);
   font-weight: 400;
@@ -551,8 +560,8 @@ p.epub-commentary {
   border-radius: var(--epub-badge-radius, 0.1em);
   color: #ffffff;
   color: var(--epub-badge-text, #ffffff);
-  font-family: "PingFang SC", "Microsoft YaHei", sans-serif;
-  font-family: var(--epub-font-badge, "PingFang SC", "Microsoft YaHei", sans-serif);
+  font-family: "PingFang SC";
+  font-family: var(--epub-font-badge, "PingFang SC");
   font-size: 0.9em;
   font-size: var(--epub-badge-size, 0.9em);
   font-weight: 700;
@@ -593,7 +602,6 @@ p.epub-commentary {
     border-radius: 0.6em;
   }
 }
-
 /* 標題、卷首與目錄 */
 
 .epub-chapter-heading {
@@ -607,27 +615,33 @@ p.epub-commentary {
   text-indent: 0;
 }
 
+.epub-has-margin-notes .epub-chapter-heading {
+  margin-inline-start: -4em;
+  margin-inline-start: var(calc(--epub-margin-note-space/2), -4em);
+}
+
 .epub-ruler-heading {
   color: #1a1a1a;
   color: var(--epub-ink, #1a1a1a);
   margin-inline: 2rem;
-  font-family: "bt", "Kaiti SC", "KaiTi", "STKaiti", serif;
-  font-family: var(--epub-font-heading, "bt", "Kaiti SC", "KaiTi", "STKaiti", serif);
+  font-family: "bt";
+  font-family: var(--epub-font-heading, "bt");
 }
 
 .epub-year-heading {
   color: #8B4513;
   color: var(--epub-year-heading, #8B4513);
   margin-inline: 0;
-  font-family: "bt", "Kaiti SC", "KaiTi", "STKaiti", serif;
-  font-family: var(--epub-font-heading, "bt", "Kaiti SC", "KaiTi", "STKaiti", serif);
+  font-family: "bt", serif;
+  font-family: var(--epub-font-heading, serif);
+  font-size: 1em;
 }
 
 .epub-year-alt {
   color: #006400;
   color: var(--epub-year-alt, #006400);
-  font-family: "kt", "Kaiti SC", "KaiTi", "STKaiti", serif;
-  font-family: var(--epub-font-note-1, "kt", "Kaiti SC", "KaiTi", "STKaiti", serif);
+  font-family: "kt";
+  font-family: var(--epub-font-note-1, "kt");
   font-size: 0.8em;
   line-height: 1.2;
   margin-inline-start: 0.5em;
@@ -635,8 +649,8 @@ p.epub-commentary {
 
 .epub-year-date {
   color: inherit;
-  font-family: "kt", "Kaiti SC", "KaiTi", "STKaiti", serif;
-  font-family: var(--epub-font-note-1, "kt", "Kaiti SC", "KaiTi", "STKaiti", serif);
+  font-family: "kt";
+  font-family: var(--epub-font-note-1, "kt");
   font-size: 0.7em;
   font-weight: 400;
   margin-inline-start: 0.15em;
@@ -649,32 +663,32 @@ p.epub-commentary {
 }
 
 .epub-volume-heading {
-  font-family: "bt", "Kaiti SC", "KaiTi", "STKaiti", serif;
-  font-family: var(--epub-font-heading, "bt", "Kaiti SC", "KaiTi", "STKaiti", serif);
-  font-size: 0.9em;
+  font-family: "bt";
+  font-family: var(--epub-font-heading, "bt");
+  font-size: 1.0em;
   margin-block: 0.25em;
-  margin-inline: 1em;
+  margin-inline: 0em;
 }
 
 .epub-volume-range {
-  font-family: "kt", "Kaiti SC", "KaiTi", "STKaiti", serif;
-  font-family: var(--epub-font-note-1, "kt", "Kaiti SC", "KaiTi", "STKaiti", serif);
+  font-family: "kt";
+  font-family: var(--epub-font-note-1, "kt");
   font-size: 0.7em;
   -hutu-note-placement: inline;
   line-height: 1;
 }
 
 .epub-volume-range-date {
-  font-family: "kt", "Kaiti SC", "KaiTi", "STKaiti", serif;
-  font-family: var(--epub-font-note-1, "kt", "Kaiti SC", "KaiTi", "STKaiti", serif);
+  font-family: "kt";
+  font-family: var(--epub-font-note-1, "kt");
   font-size: 1em;
   -hutu-note-placement: inline;
   line-height: 1;
 }
 
 .epub-volume-credits {
-  font-family: "kt", "Kaiti SC", "KaiTi", "STKaiti", serif;
-  font-family: var(--epub-font-note-1, "kt", "Kaiti SC", "KaiTi", "STKaiti", serif);
+  font-family: "kt";
+  font-family: var(--epub-font-note-1, "kt");
   font-size: 0.75em;
   margin-block: 0 1em;
   text-align: right;
@@ -686,8 +700,8 @@ p.epub-commentary {
 }
 
 .epub-juan-title {
-  font-family: "bt", "Kaiti SC", "KaiTi", "STKaiti", serif;
-  font-family: var(--epub-font-heading, "bt", "Kaiti SC", "KaiTi", "STKaiti", serif);
+  font-family: "bt";
+  font-family: var(--epub-font-heading, "bt");
   font-size: 1em;
   font-size: var(--epub-juan-title-size, 1em);
   font-weight: 400;
@@ -743,8 +757,8 @@ p.epub-commentary {
 }
 
 .epub-juan-subtitle {
-  font-family: "bt", "Kaiti SC", "KaiTi", "STKaiti", serif;
-  font-family: var(--epub-font-heading, "bt", "Kaiti SC", "KaiTi", "STKaiti", serif);
+  font-family: "bt";
+  font-family: var(--epub-font-heading, "bt");
   font-size: 1em;
   font-size: var(--epub-juan-subtitle-size, 1em);
   font-weight: 400;
@@ -756,8 +770,8 @@ p.epub-commentary {
 .epub-juan-range {
   color: #006400;
   color: var(--epub-year-alt, #006400);
-  font-family: "kt", "Kaiti SC", "KaiTi", "STKaiti", serif;
-  font-family: var(--epub-font-note-1, "kt", "Kaiti SC", "KaiTi", "STKaiti", serif);
+  font-family: "kt";
+  font-family: var(--epub-font-note-1, "kt");
   font-size: 0.8em;
   margin-inline-start: 0.5em;
   -hutu-note-placement: inline;
@@ -781,8 +795,8 @@ p.epub-commentary {
 }
 
 .epub-section-heading {
-  font-family: "bt", "Kaiti SC", "KaiTi", "STKaiti", serif;
-  font-family: var(--epub-font-heading, "bt", "Kaiti SC", "KaiTi", "STKaiti", serif);
+  font-family: "bt";
+  font-family: var(--epub-font-heading, "bt");
   font-size: 1em;
   font-size: var(--epub-heading-size, 1em);
   font-weight: 700;
@@ -794,8 +808,8 @@ p.epub-commentary {
 }
 
 .epub-subheading {
-  font-family: "bt", "Kaiti SC", "KaiTi", "STKaiti", serif;
-  font-family: var(--epub-font-heading, "bt", "Kaiti SC", "KaiTi", "STKaiti", serif);
+  font-family: "bt";
+  font-family: var(--epub-font-heading, "bt");
   font-size: 1em;
   font-size: var(--epub-subheading-size, 1em);
   font-weight: 700;
@@ -807,8 +821,8 @@ p.epub-commentary {
 }
 
 .epub-toc-heading {
-  font-family: "bt", "Kaiti SC", "KaiTi", "STKaiti", serif;
-  font-family: var(--epub-font-heading, "bt", "Kaiti SC", "KaiTi", "STKaiti", serif);
+  font-family: "bt";
+  font-family: var(--epub-font-heading, "bt");
   font-size: 1em;
   font-weight: 700;
   color: #1a1a1a;
@@ -820,7 +834,7 @@ p.epub-commentary {
 .epub-toc-list {
   list-style: none;
   margin-block: 0;
-  margin-inline: 1rem;
+  margin-inline: 2rem;
   padding: 0;
 }
 
@@ -889,8 +903,8 @@ p.epub-commentary {
 .epub-title-sub {
   color: #5b554b;
   color: var(--epub-accent, #5b554b);
-  font-family: "bt", "Kaiti SC", "KaiTi", "STKaiti", serif;
-  font-family: var(--epub-font-heading, "bt", "Kaiti SC", "KaiTi", "STKaiti", serif);
+  font-family: "bt";
+  font-family: var(--epub-font-heading, "bt");
   font-size: 1em;
   margin-block: 0 0.8em;
 }
@@ -900,8 +914,8 @@ p.epub-commentary {
   color: var(--epub-muted, #696969);
   font-size: 0.8em;
   font-size: var(--epub-credit-size, 0.8em);
-  font-family: "kt", "Kaiti SC", "KaiTi", "STKaiti", serif;
-  font-family: var(--epub-font-note-1, "kt", "Kaiti SC", "KaiTi", "STKaiti", serif);
+  font-family: "kt";
+  font-family: var(--epub-font-note-1, "kt");
   margin-block: 0.3em;
   text-indent: 0;
 }
@@ -909,8 +923,8 @@ p.epub-commentary {
 .epub-title-notice {
   color: #696969;
   color: var(--epub-muted, #696969);
-  font-family: "kt", "Kaiti SC", "KaiTi", "STKaiti", serif;
-  font-family: var(--epub-font-note-1, "kt", "Kaiti SC", "KaiTi", "STKaiti", serif);
+  font-family: "kt";
+  font-family: var(--epub-font-note-1, "kt");
   font-size: 0.65em;
   margin-block: 0.4em 0;
   text-indent: 0;
@@ -984,8 +998,8 @@ th, td {
   vertical-align: top;
   font-size: 0.85em;
   font-size: var(--epub-table-size, 0.85em);
-  font-family: "st", "Songti SC", "SimSun", "STSong", serif;
-  font-family: var(--epub-font-table, "st", "Songti SC", "SimSun", "STSong", serif);
+  font-family: "st";
+  font-family: var(--epub-font-table, "st");
   line-height: 1.2;
 }
 
@@ -1068,7 +1082,7 @@ table.epub-columns > tbody > tr > td {
 }
 
 .epub-cite-bracket {
-  font-family: "st", "Songti SC", "SimSun", "STSong", serif;
+  font-family: "st";
 }
 
 .epub-cite-backlink,
@@ -1107,8 +1121,8 @@ table.epub-columns > tbody > tr > td {
 .epub-continuation-boundary {
   margin-block-start: 2em;
   text-align: center;
-  font-family: "kt", "Kaiti SC", "KaiTi", "STKaiti", serif;
-  font-family: var(--epub-font-note-1, "kt", "Kaiti SC", "KaiTi", "STKaiti", serif);
+  font-family: "kt";
+  font-family: var(--epub-font-note-1, "kt");
   font-size: 0.9em;
 }
 
@@ -1116,8 +1130,8 @@ table.epub-columns > tbody > tr > td {
   margin-block-start: 2em;
   border-block-start: 1px solid currentColor;
   padding-block-start: 0.75em;
-  font-family: "kt", "Kaiti SC", "KaiTi", "STKaiti", serif;
-  font-family: var(--epub-font-note-1, "kt", "Kaiti SC", "KaiTi", "STKaiti", serif);
+  font-family: "kt";
+  font-family: var(--epub-font-note-1, "kt");
   font-size: 0.9em;
 }
 

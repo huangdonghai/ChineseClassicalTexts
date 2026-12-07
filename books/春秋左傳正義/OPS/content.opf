@@ -2,7 +2,7 @@
 <package xmlns="http://www.idpf.org/2007/opf" unique-identifier="uid" version="3.0" xml:lang="zh" prefix="cc: http://creativecommons.org/ns#">
 			     <metadata xmlns:dc="http://purl.org/dc/elements/1.1/">
     <dc:identifier id="uid">https://zh.wikisource.org/wiki/%E6%98%A5%E7%A7%8B%E5%B7%A6%E5%82%B3%E6%AD%A3%E7%BE%A9</dc:identifier>
-    <meta property="dcterms:modified">2026-12-04T06:04:54Z</meta>
+    <meta property="dcterms:modified">2026-12-07T16:08:23Z</meta>
     <dc:language>zh</dc:language>
     <dc:title id="meta-title">春秋左傳正義</dc:title>
     <meta refines="#meta-title" property="title-type">main</meta>
