@@ -1,0 +1,33 @@
+/* 資治通鑒本書覆蓋：卷首作者欄保留原本 grid 版式 */
+.epub-juan-credits {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 0;
+  align-items: stretch;
+  color: var(--epub-muted, #696969);
+  font-size: var(--epub-juan-credits-size, 0.8em);
+  line-height: 1.5;
+  margin-block: 0.1em;
+  margin-inline-start: 2rem;
+}
+
+.epub-juan-credits .epub-lead {
+  text-align: end;
+  text-wrap: balance;
+}
+
+.epub-juan-credits .epub-credit {
+  white-space: nowrap;
+  padding-inline-start: 1em;
+  align-self: center;
+}
+
+.epub-juan-credits .epub-credit + .epub-lead {
+  text-align: end;
+}
+
+.epub-juan-credits a {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-thickness: 0.06em;
+}
