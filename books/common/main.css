@@ -176,12 +176,12 @@
 }
 
 body {
-  color: var(--epub-ink, #1a1a1a);
-  background-color: var(--epub-paper, transparent);
-  font-family: var(--epub-font-body, "st");
-  font-size: var(--epub-body-size, 1em);
-  font-weight: var(--epub-weight-body, 400);
-  line-height: var(--epub-line-height, 1.5);
+  color: var(--epub-ink);
+  background-color: var(--epub-paper);
+  font-family: var(--epub-font-body);
+  font-size: var(--epub-body-size);
+  font-weight: var(--epub-weight-body);
+  line-height: var(--epub-line-height);
   text-align: justify;
   text-spacing-trim: trim-all;
   hanging-punctuation: force-end;
@@ -192,7 +192,7 @@ body {
 }
 
 body.epub-has-margin-notes {
-  margin-inline-start: var(--epub-margin-note-space, 8em);
+  margin-inline-start: var(--epub-margin-note-space);
   margin-inline-end: 0.5em;
 }
 
@@ -202,9 +202,9 @@ body.epub-has-margin-notes.epub-title-page {
 }
 
 h1, h2, h3, h4, h5, h6 {
-  font-family: var(--epub-font-heading, "bt");
-  font-weight: var(--epub-weight-heading, 700);
-  line-height: var(--epub-heading-line-height, 1.25);
+  font-family: var(--epub-font-heading);
+  font-weight: var(--epub-weight-heading);
+  line-height: var(--epub-heading-line-height);
   margin-block: 0.8em 0.4em;
   margin-inline: 0;
   text-indent: 0;
@@ -217,12 +217,12 @@ p {
 }
 
 a {
-  color: var(--epub-link, #004080);
+  color: var(--epub-link);
   text-decoration: none;
 }
 
 a:visited {
-  color: var(--epub-link, #004080);
+  color: var(--epub-link);
 }
 
 small {
@@ -252,7 +252,7 @@ figure {
 
 figcaption {
   font-size: 0.8em;
-  color: var(--epub-muted, #696969);
+  color: var(--epub-muted);
 }
 
 dl {
@@ -266,7 +266,7 @@ ol {
 }
 
 ol > li::marker {
-  color: var(--epub-note-margin, #9A4037);
+  color: var(--epub-note-margin);
   font-size: 0.75em;
 }
 
@@ -278,45 +278,45 @@ nav ol {
 }
 
 .epub-body-text {
-  text-indent: var(--epub-indent, 2em);
+  text-indent: var(--epub-indent);
   margin-block: 0;
   margin-inline: 0;
 }
 
 .epub-jing {
-  color: var(--epub-jing, #000000);
-  font-family: var(--epub-font-jing, "st");
-  font-weight: var(--epub-weight-jing, 400);
+  color: var(--epub-jing);
+  font-family: var(--epub-font-jing);
+  font-weight: var(--epub-weight-jing);
   text-indent: 2em;
 }
 
 .epub-chuan {
-  color: var(--epub-chuan, #1a1a1a);
-  font-family: var(--epub-font-chuan, "st");
-  font-weight: var(--epub-weight-chuan, 400);
+  color: var(--epub-chuan);
+  font-family: var(--epub-font-chuan);
+  font-weight: var(--epub-weight-chuan);
   text-indent: 2em;
 }
 
 .epub-large {
-  font-size: var(--epub-large-size, 1.15em);
+  font-size: var(--epub-large-size);
 }
 
 .epub-small {
-  font-size: var(--epub-small-size, 0.8em);
+  font-size: var(--epub-small-size);
 }
 
 .epub-name {
   text-decoration-line: underline;
   text-decoration-style: solid;
-  text-decoration-thickness: var(--epub-underline-thickness, 0.06em);
-  text-decoration-inset: var(--epub-underline-inset, 0.05em 0.05em);
+  text-decoration-thickness: var(--epub-underline-thickness);
+  text-decoration-inset: var(--epub-underline-inset);
 }
 
 .epub-book-title {
   text-decoration-line: underline;
   text-decoration-style: wavy;
-  text-decoration-thickness: var(--epub-underline-thickness, 0.06em);
-  text-decoration-inset: var(--epub-underline-inset, 0.05em 0.05em);
+  text-decoration-thickness: var(--epub-underline-thickness);
+  text-decoration-inset: var(--epub-underline-inset);
 }
 
 .epub-book-title .epub-book-title,
@@ -332,62 +332,62 @@ nav ol {
 }
 
 .epub-pua {
-  font-family: var(--epub-font-body, "st");
+  font-family: var(--epub-font-body);
 }
 
 /* 注與批語 */
 
 .epub-note {
-  font-size: var(--epub-note-size, 0.75rem);
-  line-height: var(--epub-note-line-height, 1.2);
+  font-size: var(--epub-note-size);
+  line-height: var(--epub-note-line-height);
   text-indent: 0;
 }
 
 .epub-note-1 {
-  color: var(--epub-note-1, #526C62);
-  font-family: var(--epub-font-note, "kt");
-  font-weight: var(--epub-weight-note, 400);
+  color: var(--epub-note-1);
+  font-family: var(--epub-font-note);
+  font-weight: var(--epub-weight-note);
   -hutu-note-placement: inline;
   --parent-color: var(--epub-note-1);
 }
 
 .epub-note-2 {
-  color: var(--epub-note-2, #000080);
-  font-family: var(--epub-font-note, "kt");
-  font-weight: var(--epub-weight-note, 400);
+  color: var(--epub-note-2);
+  font-family: var(--epub-font-note);
+  font-weight: var(--epub-weight-note);
   -hutu-note-placement: inline;
   --parent-color: var(--epub-note-2);
 }
 
 .epub-note-3 {
-  color: var(--epub-note-3, #996666);
-  font-family: var(--epub-font-note, "kt");
-  font-weight: var(--epub-weight-note, 400);
+  color: var(--epub-note-3);
+  font-family: var(--epub-font-note);
+  font-weight: var(--epub-weight-note);
   -hutu-note-placement: inline;
   --parent-color: var(--epub-note-3);
 }
 
 .epub-note-sub {
-  font-size: var(--epub-note-sub-size, 0.7rem);
+  font-size: var(--epub-note-sub-size);
 }
 
 .epub-note-interline {
-  color: var(--epub-note-interline, #75634B);
-  font-family: var(--epub-font-note-interline, "kt");
-  font-size: var(--epub-note-interline-size, 0.75rem);
-  font-weight: var(--epub-weight-note-interline, 400);
-  line-height: var(--epub-interline-line-height, 1.5);
+  color: var(--epub-note-interline);
+  font-family: var(--epub-font-note-interline);
+  font-size: var(--epub-note-interline-size);
+  font-weight: var(--epub-weight-note-interline);
+  line-height: var(--epub-interline-line-height);
   -hutu-note-placement: interline;
   -hutu-note-anchor: end;
   --parent-color: var(--epub-note-interline);
 }
 
 .epub-note-margin {
-  color: var(--epub-note-margin, #9A4037);
-  font-family: var(--epub-font-note-margin, "kt");
-  font-size: var(--epub-note-margin-size, 0.75rem);
-  font-weight: var(--epub-weight-note-margin, 400);
-  line-height: var(--epub-margin-line-height, 1.2);
+  color: var(--epub-note-margin);
+  font-family: var(--epub-font-note-margin);
+  font-size: var(--epub-note-margin-size);
+  font-weight: var(--epub-weight-note-margin);
+  line-height: var(--epub-margin-line-height);
   -hutu-note-placement: margin;
   margin-inline-start: 0.5em;
   margin-inline-end: 1em;
@@ -396,22 +396,22 @@ nav ol {
 }
 
 .epub-note-head {
-  color: var(--epub-note-head, #006400);
-  font-family: var(--epub-font-note-head, "kt");
-  font-weight: var(--epub-weight-note-head, 400);
+  color: var(--epub-note-head);
+  font-family: var(--epub-font-note-head);
+  font-weight: var(--epub-weight-note-head);
   --parent-color: var(--epub-note-head);
 }
 
 .epub-note-tail {
-  color: var(--epub-note-tail, #006400);
-  font-family: var(--epub-font-note-tail, "kt");
-  font-weight: var(--epub-weight-note-tail, 400);
+  color: var(--epub-note-tail);
+  font-family: var(--epub-font-note-tail);
+  font-weight: var(--epub-weight-note-tail);
   --parent-color: var(--epub-note-tail);
 }
 
 .epub-note-para {
   text-indent: 2em;
-  margin-block: var(--epub-note-gap, 0.5em);
+  margin-block: var(--epub-note-gap);
   margin-inline: 0;
 }
 
@@ -424,8 +424,8 @@ nav ol {
 }
 
 .epub-editor-note {
-  color: var(--epub-note-3, #996666);
-  font-family: var(--epub-font-note, "kt");
+  color: var(--epub-note-3);
+  font-family: var(--epub-font-note);
   font-size: 0.75em;
   font-weight: 400;
 }
@@ -436,9 +436,9 @@ nav ol {
 }
 
 .epub-notes-heading {
-  color: var(--epub-ink, #1a1a1a);
-  font-family: var(--epub-font-heading, "bt");
-  font-size: var(--epub-heading-size, 1em);
+  color: var(--epub-ink);
+  font-family: var(--epub-font-heading);
+  font-size: var(--epub-heading-size);
   font-weight: 400;
   margin-block: 1em;
   margin-inline: 0;
@@ -446,10 +446,10 @@ nav ol {
 }
 
 .epub-commentary {
-  color: var(--epub-commentary, #A22F01);
-  font-family: var(--epub-font-commentary, "kt");
-  font-size: var(--epub-commentary-size, 0.95em);
-  font-weight: var(--epub-weight-commentary, 400);
+  color: var(--epub-commentary);
+  font-family: var(--epub-font-commentary);
+  font-size: var(--epub-commentary-size);
+  font-weight: var(--epub-weight-commentary);
 }
 
 dd.epub-commentary,
@@ -460,16 +460,16 @@ p.epub-commentary {
 }
 
 .epub-variant {
-  color: var(--epub-variant, #746B82);
-  font-family: var(--epub-font-variant, "kt");
-  font-size: var(--epub-variant-size, 0.75rem);
-  font-weight: var(--epub-weight-variant, 400);
+  color: var(--epub-variant);
+  font-family: var(--epub-font-variant);
+  font-size: var(--epub-variant-size);
+  font-weight: var(--epub-weight-variant);
   -hutu-note-placement: inline;
 }
 
 .epub-variant-text {
   color: inherit;
-  border-bottom: 1px dotted var(--epub-commentary, #A22F01);
+  border-bottom: 1px dotted var(--epub-commentary);
   cursor: pointer;
   position: relative;
 }
@@ -499,12 +499,12 @@ p.epub-commentary {
   border-width: 0.5px;
   border-style: solid;
   border-color: currentColor;
-  border-radius: var(--epub-badge-radius, 0.1em);
+  border-radius: var(--epub-badge-radius);
   display: inline-block;
   line-height: 100%;
   text-indent: 0;
   margin-inline: 0.05em;
-  padding-inline: var(--epub-badge-padding, 0.05em);
+  padding-inline: var(--epub-badge-padding);
 }
 
 /* 徽章 */
@@ -513,14 +513,14 @@ p.epub-commentary {
   display: inline-block;
   text-indent: 0;
   border: 0.05em solid #526C62;
-  border-color: var(--parent-color, #526C62);
-  background-color: var(--parent-color, #526C62);
-  border-radius: var(--epub-badge-radius, 0.1em);
+  border-color: var(--parent-color);
+  background-color: var(--parent-color);
+  border-radius: var(--epub-badge-radius);
   color: #ffffff;
   line-height: 1;
   white-space: nowrap;
   margin-inline: 0.05em;
-  padding-inline: var(--epub-badge-padding, 0.05em);
+  padding-inline: var(--epub-badge-padding);
 }
 
 @supports (-hutu-note-placement: inline) {
@@ -530,8 +530,8 @@ p.epub-commentary {
 /* 標題、卷首與目錄 */
 
 .epub-chapter-heading {
-  font-size: var(--epub-heading-size, 1em);
-  font-weight: var(--epub-weight-heading, 700);
+  font-size: var(--epub-heading-size);
+  font-weight: var(--epub-weight-heading);
   line-height: inherit;
   margin-block: 1em;
   margin-inline: 0;
@@ -540,26 +540,26 @@ p.epub-commentary {
 
 @supports (width: calc(1em*0.5)) {
   .epub-has-margin-notes .epub-chapter-heading {
-    margin-inline-start: calc(var(--epub-margin-note-space, -4em) * -0.5);
+    margin-inline-start: calc(var(--epub-margin-note-space) * -0.5);
   }
 }
 
 .epub-ruler-heading {
-  color: var(--epub-ink, #1a1a1a);
+  color: var(--epub-ink);
   margin-inline: 2rem;
-  font-family: var(--epub-font-heading, "bt");
+  font-family: var(--epub-font-heading);
 }
 
 .epub-year-heading {
-  color: var(--epub-year-heading, #8B4513);
+  color: var(--epub-year-heading);
   margin-inline: 0;
-  font-family: var(--epub-font-heading, "bt");
+  font-family: var(--epub-font-heading);
   font-size: 1em;
 }
 
 .epub-year-alt {
-  color: var(--epub-year-alt, #006400);
-  font-family: var(--epub-font-note, "kt");
+  color: var(--epub-year-alt);
+  font-family: var(--epub-font-note);
   font-size: 0.8em;
   line-height: 1.2;
   margin-inline-start: 0.5em;
@@ -567,7 +567,7 @@ p.epub-commentary {
 
 .epub-year-date {
   color: inherit;
-  font-family: var(--epub-font-note, "kt");
+  font-family: var(--epub-font-note);
   font-size: 0.7em;
   font-weight: 400;
   margin-inline-start: 0.15em;
@@ -580,28 +580,28 @@ p.epub-commentary {
 }
 
 .epub-volume-heading {
-  font-family: var(--epub-font-heading, "bt");
+  font-family: var(--epub-font-heading);
   font-size: 1.0em;
   margin-block: 0.25em;
   margin-inline: 0em;
 }
 
 .epub-volume-range {
-  font-family: var(--epub-font-note, "kt");
+  font-family: var(--epub-font-note);
   font-size: 0.7em;
   -hutu-note-placement: inline;
   line-height: 1;
 }
 
 .epub-volume-range-date {
-  font-family: var(--epub-font-note, "kt");
+  font-family: var(--epub-font-note);
   font-size: 1em;
   -hutu-note-placement: inline;
   line-height: 1;
 }
 
 .epub-volume-credits {
-  font-family: var(--epub-font-note, "kt");
+  font-family: var(--epub-font-note);
   font-size: 0.75em;
   margin-block: 0 1em;
   text-align: right;
@@ -613,8 +613,8 @@ p.epub-commentary {
 }
 
 .epub-juan-title {
-  font-family: var(--epub-font-heading, "bt");
-  font-size: var(--epub-juan-title-size, 1em);
+  font-family: var(--epub-font-heading);
+  font-size: var(--epub-juan-title-size);
   font-weight: 400;
   line-height: 1.25;
   margin-block: 0 0.9em;
@@ -622,7 +622,7 @@ p.epub-commentary {
 }
 
 .epub-juan-line {
-  color: var(--epub-muted, #696969);
+  color: var(--epub-muted);
   font-size: 0.8em;
   line-height: 1.5;
   margin-block: 0.1em;
@@ -646,8 +646,8 @@ p.epub-commentary {
   flex-wrap: wrap;
   justify-content: flex-end;
   gap: 0.2em 1em;
-  color: var(--epub-muted, #696969);
-  font-size: var(--epub-juan-credits-size, 0.8em);
+  color: var(--epub-muted);
+  font-size: var(--epub-juan-credits-size);
   line-height: 1.5;
   margin-block: 0.1em;
   margin-inline-start: 2rem;
@@ -665,8 +665,8 @@ p.epub-commentary {
 }
 
 .epub-juan-subtitle {
-  font-family: var(--epub-font-heading, "bt");
-  font-size: var(--epub-juan-subtitle-size, 1em);
+  font-family: var(--epub-font-heading);
+  font-size: var(--epub-juan-subtitle-size);
   font-weight: 400;
   line-height: 1.5;
   margin-block: 0.9em 0.6em;
@@ -674,8 +674,8 @@ p.epub-commentary {
 }
 
 .epub-juan-range {
-  color: var(--epub-year-alt, #006400);
-  font-family: var(--epub-font-note, "kt");
+  color: var(--epub-year-alt);
+  font-family: var(--epub-font-note);
   font-size: 0.8em;
   margin-inline-start: 0.5em;
   -hutu-note-placement: inline;
@@ -683,8 +683,8 @@ p.epub-commentary {
 }
 
 .epub-juan-intro {
-  color: var(--epub-accent, #5b554b);
-  font-size: var(--epub-juan-intro-size, 0.9em);
+  color: var(--epub-accent);
+  font-size: var(--epub-juan-intro-size);
   margin-block: 0.6em;
   margin-inline: 0;
   padding-inline-start: 0.8em;
@@ -697,9 +697,9 @@ p.epub-commentary {
 }
 
 .epub-section-heading {
-  font-family: var(--epub-font-heading, "bt");
-  font-size: var(--epub-heading-size, 1em);
-  font-weight: var(--epub-weight-heading, 700);
+  font-family: var(--epub-font-heading);
+  font-size: var(--epub-heading-size);
+  font-weight: var(--epub-weight-heading);
   line-height: inherit;
   margin-block: 1em 0.5em;
   margin-inline: 0;
@@ -707,9 +707,9 @@ p.epub-commentary {
 }
 
 .epub-subheading {
-  font-family: var(--epub-font-heading, "bt");
-  font-size: var(--epub-subheading-size, 1em);
-  font-weight: var(--epub-weight-heading, 700);
+  font-family: var(--epub-font-heading);
+  font-size: var(--epub-subheading-size);
+  font-weight: var(--epub-weight-heading);
   line-height: inherit;
   margin-block: 0.9em 0.4em;
   margin-inline: 0;
@@ -717,10 +717,10 @@ p.epub-commentary {
 }
 
 .epub-toc-heading {
-  font-family: var(--epub-font-heading, "bt");
+  font-family: var(--epub-font-heading);
   font-size: 1em;
   font-weight: 700;
-  color: var(--epub-ink, #1a1a1a);
+  color: var(--epub-ink);
   margin-block: 0.9em;
   margin-inline: 1rem;
 }
@@ -748,8 +748,8 @@ p.epub-commentary {
 }
 
 .epub-book-intro {
-  color: var(--epub-accent, #5b554b);
-  font-size: var(--epub-book-intro-size, 0.9em);
+  color: var(--epub-accent);
+  font-size: var(--epub-book-intro-size);
   line-height: 1.7;
   margin-block: 1em;
   margin-inline: 0;
@@ -760,7 +760,7 @@ p.epub-commentary {
 
 .epub-cover-page,
 .epub-title-page {
-  background-color: var(--epub-paper, transparent);
+  background-color: var(--epub-paper);
   text-align: center;
   margin-inline: auto;
   text-indent: 0;
@@ -777,35 +777,35 @@ p.epub-commentary {
 }
 
 .epub-title-page h1 {
-  font-size: var(--epub-title-size, 1.6em);
+  font-size: var(--epub-title-size);
   font-weight: 400;
   margin-block: 1.2em 0.2em;
 }
 
 .epub-title-author {
-  color: var(--epub-muted, #696969);
-  font-size: var(--epub-author-size, 0.9em);
+  color: var(--epub-muted);
+  font-size: var(--epub-author-size);
   margin-block: 0.35em;
 }
 
 .epub-title-sub {
-  color: var(--epub-accent, #5b554b);
-  font-family: var(--epub-font-heading, "bt");
+  color: var(--epub-accent);
+  font-family: var(--epub-font-heading);
   font-size: 1em;
   margin-block: 0 0.8em;
 }
 
 .epub-title-credit {
-  color: var(--epub-muted, #696969);
-  font-size: var(--epub-credit-size, 0.8em);
-  font-family: var(--epub-font-note, "kt");
+  color: var(--epub-muted);
+  font-size: var(--epub-credit-size);
+  font-family: var(--epub-font-note);
   margin-block: 0.3em;
   text-indent: 0;
 }
 
 .epub-title-notice {
-  color: var(--epub-muted, #696969);
-  font-family: var(--epub-font-note, "kt");
+  color: var(--epub-muted);
+  font-family: var(--epub-font-note);
   font-size: 0.65em;
   margin-block: 0.4em 0;
   text-indent: 0;
@@ -813,7 +813,7 @@ p.epub-commentary {
 
 .epub-book-author {
   font-size: 0.9em;
-  color: var(--epub-muted, #696969);
+  color: var(--epub-muted);
 }
 
 .epub-book-info {
@@ -839,7 +839,7 @@ p.epub-commentary {
   align-items: center;
   gap: 0.5em;
   box-sizing: border-box;
-  border: 1px solid var(--epub-rule, #999999);
+  border: 1px solid var(--epub-rule);
   padding: 0.6em;
   margin-block: 1em 0.25em;
   page-break-before: always;
@@ -870,11 +870,11 @@ table {
 }
 
 th, td {
-  border: 0.05em solid var(--epub-rule, #999999);
-  padding: var(--epub-table-padding, 0.15em 0.25em);
+  border: 0.05em solid var(--epub-rule);
+  padding: var(--epub-table-padding);
   vertical-align: top;
-  font-size: var(--epub-table-size, 0.85em);
-  font-family: var(--epub-font-table, "st");
+  font-size: var(--epub-table-size);
+  font-family: var(--epub-font-table);
   line-height: 1.2;
 }
 
@@ -970,7 +970,7 @@ table.epub-columns > tbody > tr > td {
 }
 
 .epub-external {
-  color: var(--epub-link, #004080);
+  color: var(--epub-link);
 }
 
 .epub-file,
@@ -998,7 +998,7 @@ table.epub-columns > tbody > tr > td {
 .epub-continuation-boundary {
   margin-block-start: 2em;
   text-align: center;
-  font-family: var(--epub-font-note, "kt");
+  font-family: var(--epub-font-note);
   font-size: 0.9em;
 }
 
@@ -1006,7 +1006,7 @@ table.epub-columns > tbody > tr > td {
   margin-block-start: 2em;
   border-block-start: 1px solid currentColor;
   padding-block-start: 0.75em;
-  font-family: var(--epub-font-note, "kt");
+  font-family: var(--epub-font-note);
   font-size: 0.9em;
 }
 
@@ -1022,7 +1022,7 @@ table.epub-columns > tbody > tr > td {
 /* 資料框（保留通用組件，當前正文未使用） */
 
 .epub-box {
-  border: 1px solid var(--epub-rule, #999999);
+  border: 1px solid var(--epub-rule);
   background-color: transparent;
   color: inherit;
 }
@@ -1039,7 +1039,7 @@ table.epub-columns > tbody > tr > td {
 }
 
 .epub-box-title {
-  color: var(--epub-ink, #1a1a1a);
+  color: var(--epub-ink);
   font-size: larger;
 }
 
