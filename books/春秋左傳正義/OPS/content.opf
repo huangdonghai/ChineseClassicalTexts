@@ -2,7 +2,7 @@
 <package xmlns="http://www.idpf.org/2007/opf" unique-identifier="uid" version="3.0" xml:lang="zh" prefix="cc: http://creativecommons.org/ns#">
 			     <metadata xmlns:dc="http://purl.org/dc/elements/1.1/">
     <dc:identifier id="uid">https://zh.wikisource.org/wiki/%E6%98%A5%E7%A7%8B%E5%B7%A6%E5%82%B3%E6%AD%A3%E7%BE%A9</dc:identifier>
-    <meta property="dcterms:modified">2026-12-07T16:08:23Z</meta>
+    <meta property="dcterms:modified">2026-12-08T02:44:52Z</meta>
     <dc:language>zh</dc:language>
     <dc:title id="meta-title">春秋左傳正義</dc:title>
     <meta refines="#meta-title" property="title-type">main</meta>
@@ -27,7 +27,7 @@
 			     <manifest>
 				    <item href="nav.xhtml" id="nav" media-type="application/xhtml+xml" properties="nav"/>
 				    <item href="toc.ncx" id="ncx" media-type="application/x-dtbncx+xml"/><item id="cover" href="cover.xhtml" media-type="application/xhtml+xml"/><item id="cover-image" href="images/cover.jpg" media-type="image/jpeg" properties="cover-image"/><item id="title" href="title.xhtml" media-type="application/xhtml+xml"/>
-				    <item id="mainCss" href="main.css" media-type="text/css"/><item id="Wikisource-logo.svg.png" href="images/Wikisource-logo.svg.png" media-type="image/png"/><item id="c00" href="c00.xhtml" media-type="application/xhtml+xml"/>
+				    <item id="mainCss" href="main.css" media-type="text/css"/><item id="localCss" href="local.css" media-type="text/css"/><item id="Wikisource-logo.svg.png" href="images/Wikisource-logo.svg.png" media-type="image/png"/><item id="c00" href="c00.xhtml" media-type="application/xhtml+xml"/>
 <item id="c01" href="c01.xhtml" media-type="application/xhtml+xml"/>
 <item id="c02" href="c02.xhtml" media-type="application/xhtml+xml"/>
 <item id="c03" href="c03.xhtml" media-type="application/xhtml+xml"/>

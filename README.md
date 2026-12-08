@@ -55,7 +55,7 @@ GFDL-1.3.txt
 
 - 九书共用 [books/common/main.css](books/common/main.css)，颜色、字体、字重、字号、行高、缩进、间距、表格、下划线、徽章等参数集中在 `:root`；每个 `var()` 都保留字面 fallback。
 - 配色方案与色值说明见 [books/common/colors.md](books/common/colors.md)，预览图见 [colors.jpg](books/common/colors.jpg)。
-- 各书的 `OPS/main.css` 是指向 `books/common/main.css` 的相对符号链接；本书差异放在该书的 `OPS/local.css`，例如资治通鉴的卷首作者栏。
+- 各书的 `OPS/main.css` 是指向 `books/common/main.css` 的相对符号链接；本书差异放在该书的 `OPS/local.css`，例如资治通鉴的卷首作者栏、春秋左传正义的徽章色。
 - 注文层次：
   - `epub-note-1`：注、集解、单注本。
   - `epub-note-2`：音义、索隐、考异。
