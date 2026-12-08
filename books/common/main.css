@@ -570,8 +570,7 @@ p.epub-commentary {
   display: block;
 }
 
-.epub-edition-mark,
-.epub-edition-mark-jx {
+.epub-badge-border {
   border-width: 0.5px;
   border-style: solid;
   border-color: currentColor;
