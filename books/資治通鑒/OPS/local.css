@@ -4,8 +4,8 @@
   grid-template-columns: 1fr auto;
   gap: 0;
   align-items: stretch;
-  color: var(--epub-muted, #696969);
-  font-size: var(--epub-juan-credits-size, 0.8em);
+  color: var(--epub-muted);
+  font-size: var(--epub-juan-credits-size);
   line-height: 1.5;
   margin-block: 0.1em;
   margin-inline-start: 2rem;

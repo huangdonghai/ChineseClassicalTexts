@@ -1,21 +1,25 @@
 /* 春秋左傳正義徽章獨立於注文之外，需由本書指定顏色。 */
-.epub-badge-1 {
-  background-color: #435E82;
-  background-color: var(--epub-note-1, #435E82);
-  border-color: #435E82;
-  border-color: var(--epub-note-1, #435E82);
+.epub-badge-border.epub-badge-1 {
+  color: var(--epub-note-1);
+  border-color: currentColor;
+  font-size: 0.9em;
+  font-weight: 900;
+  font-family: bt;
 }
 
-.epub-badge-2 {
-  background-color: #41665A;
-  background-color: var(--epub-note-2, #41665A);
-  border-color: #41665A;
-  border-color: var(--epub-note-2, #41665A);
+.epub-badge-border.epub-badge-2 {
+  color: var(--epub-note-2);
+  border-color: currentColor;
+  font-size: 0.9em;
+  font-weight: 900;
+  font-family: bt;
 }
 
 .epub-badge-3 {
-  background-color: #8A5B43;
-  background-color: var(--epub-note-3, #8A5B43);
-  border-color: #8A5B43;
-  border-color: var(--epub-note-3, #8A5B43);
+  background-color: var(--epub-note-3);
+  border-color: var(--epub-note-3);
+  font-weight: 900;
+  border-radius: 40%;
+  border-width: 0.15em;
+  font-family: bt;
 }
