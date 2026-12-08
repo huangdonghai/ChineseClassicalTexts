@@ -71,7 +71,6 @@
   --epub-font-commentary: "st";
   --epub-font-variant: "kt";
   --epub-font-heading: "bt";
-  --epub-font-badge: "bt";
   --epub-font-table: "st";
 
   /* 字重 */
@@ -88,7 +87,6 @@
   --epub-weight-commentary: 400;
   --epub-weight-variant: 400;
   --epub-weight-heading: 700;
-  --epub-weight-badge: 700;
 
   /* 字號 */
   --epub-body-size: 1em;
@@ -111,7 +109,6 @@
   --epub-book-intro-size: 0.9em;
   --epub-juan-intro-size: 0.9em;
   --epub-table-size: 0.85em;
-  --epub-badge-size: 1.0em;
 
   /* 版式 */
   --epub-line-height: 1.5;
@@ -574,12 +571,14 @@ p.epub-commentary {
   border-width: 0.5px;
   border-style: solid;
   border-color: currentColor;
-  border-radius: 2px;
+  border-radius: 0.1em;
+  border-radius: var(--epub-badge-radius, 0.1em);
   display: inline-block;
   line-height: 100%;
   text-indent: 0;
   margin-inline: 0.05em;
   padding-inline: 0.05em;
+  padding-inline: var(--epub-badge-padding, 0.05em);
 }
 
 /* 徽章 */
@@ -595,12 +594,6 @@ p.epub-commentary {
   border-radius: var(--epub-badge-radius, 0.1em);
   color: #ffffff;
   color: var(--epub-badge-text, #ffffff);
-  font-family: bt;
-  font-family: var(--epub-font-badge, bt);
-  font-size: 0.9em;
-  font-size: var(--epub-badge-size, 0.9em);
-  font-weight: 700;
-  font-weight: var(--epub-weight-badge, 700);
   line-height: 1;
   white-space: nowrap;
   margin-inline: 0.05em;
