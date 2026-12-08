@@ -152,13 +152,7 @@
 
 \#536B45
 
-反白標籤
-
-\--epub-badge-text
-
-\#FFFFFF
-
-`--epub-paper` 仍然保留 `transparent`，让阅读器自身控制纸张背景及纹理。
+`--epub-paper` 仍然保留 `transparent`，让阅读器自身控制纸张背景及纹理。徽章文字固定为白色，不设变量。
 
 ## **三、实际阅读效果**
 
@@ -230,9 +224,6 @@
   /* 紀年 */
   --epub-year-heading: #292620;
   --epub-year-alt: #536B45;
-
-  /* 反白標記 */
-  --epub-badge-text: #FFFFFF;
 }
 ```
 

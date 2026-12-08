@@ -22,7 +22,7 @@
   --epub-paper: transparent;
   --epub-year-heading: #1a1a1a;
   --epub-year-alt: #006400;
-  --epub-badge-text: #ffffff;*/
+  */
 
     /* 文字與角色色 */
   --epub-ink: #292620;
@@ -52,10 +52,6 @@
   /* 紀年 */
   --epub-year-heading: #292620;
   --epub-year-alt: #536B45;
-
-  /* 反白標記 */
-  --epub-badge-text: #FFFFFF;
-
 
   /* 字體 */
   --epub-font-body: "st";
@@ -593,7 +589,6 @@ p.epub-commentary {
   border-radius: 0.1em;
   border-radius: var(--epub-badge-radius, 0.1em);
   color: #ffffff;
-  color: var(--epub-badge-text, #ffffff);
   line-height: 1;
   white-space: nowrap;
   margin-inline: 0.05em;
