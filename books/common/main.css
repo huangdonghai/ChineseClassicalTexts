@@ -54,18 +54,18 @@
   --epub-year-alt: #536B45;
 
   /* 字體 */
-  --epub-font-body: "st";
-  --epub-font-jing: "st";
-  --epub-font-chuan: "st";
-  --epub-font-note: "kt";
-  --epub-font-note-interline: "kt";
-  --epub-font-note-margin: "kt";
-  --epub-font-note-head: "kt";
-  --epub-font-note-tail: "kt";
-  --epub-font-commentary: "st";
-  --epub-font-variant: "kt";
-  --epub-font-heading: "bt";
-  --epub-font-table: "st";
+  --epub-font-body: "st"; /* 正文 */
+  --epub-font-jing: "st"; /* 經文 */
+  --epub-font-chuan: "st"; /* 傳文 */
+  --epub-font-note: "kt"; /* 注文（note1–3） */
+  --epub-font-note-interline: "kt"; /* 行間注 */
+  --epub-font-note-margin: "kt"; /* 邊注 */
+  --epub-font-note-head: "kt"; /* 章首注 */
+  --epub-font-note-tail: "kt"; /* 章尾注 */
+  --epub-font-commentary: "st"; /* 評注／硃批 */
+  --epub-font-variant: "kt"; /* 異文／校記 */
+  --epub-font-heading: "bt"; /* 標題 */
+  --epub-font-table: "st"; /* 表格 */
 
   /* 字重 */
   --epub-weight-body: 400;
