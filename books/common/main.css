@@ -160,11 +160,11 @@
 }
 @font-face {
   font-family: "kt";
-  src: local("LXGW WenKai Light");
+  src: local("楷体");
 }
 @font-face {
   font-family: "ht";
-  src: local("TsukuMinPr6-HV");
+  src: local("黑体");
 }
 @font-face {
   font-family: "yt";
