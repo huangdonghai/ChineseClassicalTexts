@@ -9433,7 +9433,11 @@
 			    </navPoint>
 			  </navPoint>
 			</navPoint>
-			<navPoint id="n2356" playOrder="2357">
+			<navPoint id="n_timeline" playOrder="2357">
+			  <navLabel><text>資治通鑑日食年表</text></navLabel>
+			  <content src="timeline.xhtml"/>
+			</navPoint>
+			<navPoint id="n2356" playOrder="2358">
 			  <navLabel><text>关于</text></navLabel>
 			  <content src="about.xhtml"/>
 			</navPoint>
