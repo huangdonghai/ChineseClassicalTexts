@@ -2,7 +2,7 @@
 <package xmlns="http://www.idpf.org/2007/opf" unique-identifier="uid" version="3.0" xml:lang="zh-Hant" prefix="cc: http://creativecommons.org/ns#">
 <metadata xmlns:dc="http://purl.org/dc/elements/1.1/">
 <dc:identifier id="uid">https://zh.wikisource.org/wiki/%E4%B8%89%E5%9C%8B%E5%BF%97</dc:identifier>
-<meta property="dcterms:modified">2026-12-07T03:40:41Z</meta>
+<meta property="dcterms:modified">2026-12-10T05:31:21Z</meta>
 <dc:language>zh</dc:language>
 <dc:title id="meta-title">三國志</dc:title>
 <meta refines="#meta-title" property="title-type">main</meta>

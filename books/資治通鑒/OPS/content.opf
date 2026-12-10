@@ -2,7 +2,7 @@
 <package xmlns="http://www.idpf.org/2007/opf" unique-identifier="uid" version="3.0" xml:lang="zh" prefix="cc: http://creativecommons.org/ns#">
 			     <metadata xmlns:dc="http://purl.org/dc/elements/1.1/">
     <dc:identifier id="uid">https://zh.wikisource.org/wiki/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%92_%28%E8%83%A1%E4%B8%89%E7%9C%81%E9%9F%B3%E6%B3%A8%29</dc:identifier>
-    <meta property="dcterms:modified">2026-12-09T12:58:09Z</meta>
+    <meta property="dcterms:modified">2026-12-10T05:31:21Z</meta>
     <dc:language>zh</dc:language>
     <dc:title id="meta-title">資治通鑒 (胡三省音注)</dc:title>
     <meta refines="#meta-title" property="title-type">main</meta>

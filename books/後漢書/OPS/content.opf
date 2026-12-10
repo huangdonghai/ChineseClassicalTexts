@@ -2,7 +2,7 @@
 <package xmlns="http://www.idpf.org/2007/opf" unique-identifier="uid" version="3.0" xml:lang="zh-Hant" prefix="cc: http://creativecommons.org/ns#">
 <metadata xmlns:dc="http://purl.org/dc/elements/1.1/">
     <dc:identifier id="uid">https://zh.wikisource.org/wiki/%E5%BE%8C%E6%BC%A2%E6%9B%B8</dc:identifier>
-    <meta property="dcterms:modified">2026-12-07T16:12:19Z</meta>
+    <meta property="dcterms:modified">2026-12-10T05:31:21Z</meta>
     <dc:language>zh</dc:language>
     <dc:title id="meta-title">後漢書</dc:title>
     <meta refines="#meta-title" property="title-type">main</meta>
