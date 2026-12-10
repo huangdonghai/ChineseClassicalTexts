@@ -2,7 +2,7 @@
 <package xmlns="http://www.idpf.org/2007/opf" unique-identifier="uid" version="3.0" xml:lang="zh-Hant" prefix="cc: http://creativecommons.org/ns#">
 <metadata xmlns:dc="http://purl.org/dc/elements/1.1/">
 <dc:identifier id="uid">https://zh.wikisource.org/wiki/%E7%BA%8C%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91</dc:identifier>
-<meta property="dcterms:modified">2026-12-06T16:22:45Z</meta>
+<meta property="dcterms:modified">2026-12-10T05:01:17Z</meta>
 <dc:language>zh</dc:language>
 <dc:title id="meta-title">續資治通鑑</dc:title>
 <meta refines="#meta-title" property="title-type">main</meta>
@@ -27,6 +27,7 @@
 <item id="cover-image" href="images/cover.jpg" media-type="image/jpeg" properties="cover-image"/>
 <item id="title" href="title.xhtml" media-type="application/xhtml+xml"/>
 <item id="mainCss" href="main.css" media-type="text/css"/>
+<item id="localCss" href="local.css" media-type="text/css"/>
 <item id="c0" href="c0.xhtml" media-type="application/xhtml+xml"/>
 <item id="c2" href="c2.xhtml" media-type="application/xhtml+xml"/>
 <item id="c3" href="c3.xhtml" media-type="application/xhtml+xml"/>

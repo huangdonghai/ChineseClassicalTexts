@@ -641,10 +641,10 @@ p.epub-commentary {
 }
 
 .epub-juan-credits {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: flex-end;
-  gap: 0.2em 1em;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 0;
+  align-items: stretch;
   color: var(--epub-muted);
   font-size: var(--epub-juan-credits-size);
   line-height: 1.5;
@@ -661,6 +661,17 @@ p.epub-commentary {
   white-space: nowrap;
   padding-inline-start: 1em;
   align-self: center;
+}
+
+.epub-juan-credits a {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-thickness: 0.06em;
+}
+
+/* 純文本署名（明通鑑）在 grid 下須顯式對齊行末 */
+p.epub-juan-credits {
+  text-align: end;
 }
 
 .epub-juan-subtitle {
