@@ -69,17 +69,17 @@
   --epub-font-table: "st"; /* 表格 */
 
   /* 字重 */
-  --epub-weight-body: 400;
-  --epub-weight-jing: 400;
-  --epub-weight-chuan: 400;
-  --epub-weight-note: 400;
-  --epub-weight-note-interline: 300;
-  --epub-weight-note-margin: 300;
-  --epub-weight-note-head: 300;
-  --epub-weight-note-tail: 300;
+  --epub-weight-body: 500;
+  --epub-weight-jing: 500;
+  --epub-weight-chuan: 500;
+  --epub-weight-note: 200;
+  --epub-weight-note-interline: 200;
+  --epub-weight-note-margin: 200;
+  --epub-weight-note-head: 200;
+  --epub-weight-note-tail: 200;
   --epub-weight-commentary: 400;
   --epub-weight-variant: 400;
-  --epub-weight-poem: 400;
+  --epub-weight-poem: 500;
   --epub-weight-heading: 900;
 
   /* 字號 */
@@ -427,7 +427,7 @@ nav ol {
   color: var(--epub-note-3);
   font-family: var(--epub-font-note);
   font-size: 0.75em;
-  font-weight: 400;
+  font-weight: var(--epub-weight-note);
 }
 
 .epub-verse-note {
@@ -439,7 +439,7 @@ nav ol {
   color: var(--epub-ink);
   font-family: var(--epub-font-heading);
   font-size: var(--epub-heading-size);
-  font-weight: 400;
+  font-weight: var(--epub-weight-heading);
   margin-block: 1em;
   margin-inline: 0;
   text-indent: 0;
@@ -569,7 +569,7 @@ p.epub-commentary {
   color: inherit;
   font-family: var(--epub-font-note);
   font-size: 0.7em;
-  font-weight: 400;
+  font-weight: var(--epub-weight-note);
   margin-inline-start: 0.15em;
 }
 
@@ -615,7 +615,6 @@ p.epub-commentary {
 .epub-juan-title {
   font-family: var(--epub-font-heading);
   font-size: var(--epub-juan-title-size);
-  font-weight: 400;
   line-height: 1.25;
   margin-block: 0 0.9em;
   margin-inline: 0;
@@ -667,7 +666,6 @@ p.epub-commentary {
 .epub-juan-subtitle {
   font-family: var(--epub-font-heading);
   font-size: var(--epub-juan-subtitle-size);
-  font-weight: 400;
   line-height: 1.5;
   margin-block: 0.9em 0.6em;
   margin-inline: 1rem;
@@ -719,7 +717,7 @@ p.epub-commentary {
 .epub-toc-heading {
   font-family: var(--epub-font-heading);
   font-size: 1em;
-  font-weight: 700;
+  font-weight: var(--epub-weight-heading);
   color: var(--epub-ink);
   margin-block: 0.9em;
   margin-inline: 1rem;
@@ -778,7 +776,7 @@ p.epub-commentary {
 
 .epub-title-page h1 {
   font-size: var(--epub-title-size);
-  font-weight: 400;
+  font-weight: var(--epub-weight-heading);
   margin-block: 1.2em 0.2em;
 }
 
@@ -823,7 +821,7 @@ p.epub-commentary {
 
 .epub-about h1 {
   font-size: 1em;
-  font-weight: 400;
+  font-weight: var(--epub-weight-heading);
   margin-block: 1em;
 }
 
