@@ -190,6 +190,8 @@ body {
   font-synthesis-weight: none;
   margin-block: 0;
   /*margin-inline: 0;*/
+    orphans: 1;
+    widows: 1;
 }
 
 body.epub-has-margin-notes {
@@ -641,6 +643,7 @@ p.epub-commentary {
 .epub-author {
   white-space: nowrap;
   text-indent: 0;
+  text-spacing-trim: trim-all !important;
 }
 
 .epub-juan-credits {
@@ -661,6 +664,7 @@ p.epub-commentary {
   text-align: end;
   text-wrap: balance;
   text-indent: 0;
+  text-spacing-trim: trim-all !important;
 }
 
 .epub-credit {
@@ -668,6 +672,7 @@ p.epub-commentary {
   padding-inline-start: 1em;
   align-self: center;
   text-indent: 0;
+  text-spacing-trim: trim-all !important;
 }
 
 .epub-juan-credits a {
@@ -675,11 +680,13 @@ p.epub-commentary {
   text-decoration: underline;
   text-decoration-thickness: 0.06em;
   text-indent: 0;
+  text-spacing-trim: trim-all !important;
 }
 
 /* 純文本署名（明通鑑）在 grid 下須顯式對齊行末 */
 p.epub-juan-credits {
   text-align: end;
+  text-spacing-trim: trim-all !important;
 }
 
 .epub-juan-subtitle {
@@ -803,6 +810,7 @@ p.epub-juan-credits {
   color: var(--epub-muted);
   font-size: var(--epub-author-size);
   margin-block: 0.35em;
+  text-spacing-trim: trim-all !important;
 }
 
 .epub-title-sub {
@@ -831,6 +839,7 @@ p.epub-juan-credits {
 .epub-book-author {
   font-size: 0.9em;
   color: var(--epub-muted);
+  text-spacing-trim: trim-all !important;
 }
 
 .epub-book-info {
@@ -886,6 +895,7 @@ thead, tfoot { break-inside: avoid; }
 
 .epub-table {
   margin-block: 0.6em;
+  hanging-punctuation: none !important;
 }
 
 th, td {
@@ -895,6 +905,7 @@ th, td {
   font-size: var(--epub-table-size);
   font-family: var(--epub-font-table);
   line-height: 1.2;
+  hanging-punctuation: none !important;
 }
 
 table.epub-columns {
@@ -905,6 +916,7 @@ table.epub-columns {
   padding: 0;
   width: 100%;
   table-layout: fixed;
+  hanging-punctuation: none !important;
 }
 
 table.epub-columns > tr > td,
@@ -913,6 +925,7 @@ table.epub-columns > tbody > tr > td {
   border: none;
   padding: 0;
   font-size: 1em;
+  hanging-punctuation: none !important;
 }
 
 .epub-full-width {
