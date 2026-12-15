@@ -148,6 +148,7 @@
   system: extends cjk-decimal;
   prefix: "〔";
   suffix: "〕";
+  text-spacing-trim: trim-all !important;
 }
 
 @font-face {
@@ -634,6 +635,7 @@ p.epub-commentary {
   gap: 0.2em 1em;
   justify-content: flex-end;
   align-items: flex-start;
+  text-spacing-trim: trim-all !important;
 }
 
 .epub-author {
@@ -652,6 +654,7 @@ p.epub-commentary {
   margin-block: 0.1em;
   margin-inline-start: 2rem;
   text-indent: 0;
+  text-spacing-trim: trim-all !important;
 }
 
 .epub-lead {
@@ -876,7 +879,7 @@ table {
   border-collapse: collapse;
   border-spacing: 0;
   writing-mode: vertical-rl;
-  hanging-punctuation: none;
+  hanging-punctuation: none !important;
   margin-block: 0.6em;
 }
 
