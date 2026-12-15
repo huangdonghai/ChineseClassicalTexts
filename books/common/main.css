@@ -128,7 +128,7 @@
 
   /* 徽章 */
   --epub-badge-padding: 0.05em;
-  --epub-badge-radius: 0.1em;
+  --epub-badge-radius: 0.15em;
 }
 
 @supports not (-hutu-note-placement: margin) {
