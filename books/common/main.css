@@ -638,6 +638,7 @@ p.epub-commentary {
 
 .epub-author {
   white-space: nowrap;
+  text-indent: 0;
 }
 
 .epub-juan-credits {
@@ -650,23 +651,27 @@ p.epub-commentary {
   line-height: 1.5;
   margin-block: 0.1em;
   margin-inline-start: 2rem;
+  text-indent: 0;
 }
 
 .epub-lead {
   text-align: end;
   text-wrap: balance;
+  text-indent: 0;
 }
 
 .epub-credit {
   white-space: nowrap;
   padding-inline-start: 1em;
   align-self: center;
+  text-indent: 0;
 }
 
 .epub-juan-credits a {
   color: inherit;
   text-decoration: underline;
   text-decoration-thickness: 0.06em;
+  text-indent: 0;
 }
 
 /* 純文本署名（明通鑑）在 grid 下須顯式對齊行末 */
@@ -871,6 +876,7 @@ table {
   border-collapse: collapse;
   border-spacing: 0;
   writing-mode: vertical-rl;
+  hanging-punctuation: none;
   margin-block: 0.6em;
 }
 
