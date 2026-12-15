@@ -878,10 +878,11 @@ p.epub-juan-credits {
 table {
   border-collapse: collapse;
   border-spacing: 0;
-  writing-mode: vertical-rl;
   hanging-punctuation: none !important;
   margin-block: 0.6em;
 }
+
+thead, tfoot { break-inside: avoid; }
 
 .epub-table {
   margin-block: 0.6em;
@@ -904,7 +905,6 @@ table.epub-columns {
   padding: 0;
   width: 100%;
   table-layout: fixed;
-  writing-mode: vertical-rl;
 }
 
 table.epub-columns > tr > td,
